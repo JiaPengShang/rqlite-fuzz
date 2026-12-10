@@ -1,0 +1,29 @@
+# third-party sources and build outputs (see README: 环境)
+third_party/
+bin/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# experiment outputs are large; keep only the per-run summaries of the two comparison experiments
+runs/*
+!runs/exp/
+!runs/exp2/
+runs/exp/*/*
+runs/exp2/*/*
+!runs/exp/*/summary.json
+!runs/exp2/*/summary.json
+runs/**/*.log
+
+# the report contains the group members' personal information
+report/report.md
+report/report*.docx
+report/report*.pdf
+
+# report build intermediates
+report/ref-default.docx
+report/reference.docx
+report/_ref/
+report/_out/
+report/ref/

@@ -1,0 +1,1502 @@
+{
+ "name": "sqlancer-baseline",
+ "elapsed_s": 1802.0,
+ "coverage_pct": 21.558,
+ "covered_statements": 3904,
+ "total_statements": 18109,
+ "coverage_history": [
+  [
+   1.16,
+   2291,
+   12.651
+  ],
+  [
+   15.22,
+   2757,
+   15.224
+  ],
+  [
+   25.9,
+   3628,
+   20.034
+  ],
+  [
+   35.93,
+   3668,
+   20.255
+  ],
+  [
+   45.95,
+   3867,
+   21.354
+  ],
+  [
+   55.94,
+   3867,
+   21.354
+  ],
+  [
+   65.9,
+   3871,
+   21.376
+  ],
+  [
+   75.97,
+   3871,
+   21.376
+  ],
+  [
+   85.94,
+   3871,
+   21.376
+  ],
+  [
+   95.95,
+   3871,
+   21.376
+  ],
+  [
+   105.93,
+   3871,
+   21.376
+  ],
+  [
+   115.95,
+   3881,
+   21.431
+  ],
+  [
+   125.92,
+   3881,
+   21.431
+  ],
+  [
+   135.96,
+   3881,
+   21.431
+  ],
+  [
+   145.93,
+   3881,
+   21.431
+  ],
+  [
+   156.19,
+   3881,
+   21.431
+  ],
+  [
+   166.13,
+   3882,
+   21.437
+  ],
+  [
+   187.5,
+   3882,
+   21.437
+  ],
+  [
+   197.53,
+   3882,
+   21.437
+  ],
+  [
+   207.54,
+   3882,
+   21.437
+  ],
+  [
+   217.5,
+   3882,
+   21.437
+  ],
+  [
+   227.52,
+   3882,
+   21.437
+  ],
+  [
+   237.5,
+   3882,
+   21.437
+  ],
+  [
+   247.51,
+   3882,
+   21.437
+  ],
+  [
+   257.51,
+   3882,
+   21.437
+  ],
+  [
+   267.56,
+   3882,
+   21.437
+  ],
+  [
+   277.5,
+   3882,
+   21.437
+  ],
+  [
+   287.52,
+   3882,
+   21.437
+  ],
+  [
+   297.49,
+   3882,
+   21.437
+  ],
+  [
+   307.47,
+   3884,
+   21.448
+  ],
+  [
+   317.5,
+   3884,
+   21.448
+  ],
+  [
+   327.61,
+   3884,
+   21.448
+  ],
+  [
+   337.6,
+   3884,
+   21.448
+  ],
+  [
+   347.61,
+   3884,
+   21.448
+  ],
+  [
+   357.66,
+   3884,
+   21.448
+  ],
+  [
+   389.92,
+   3884,
+   21.448
+  ],
+  [
+   399.92,
+   3884,
+   21.448
+  ],
+  [
+   409.96,
+   3884,
+   21.448
+  ],
+  [
+   419.96,
+   3884,
+   21.448
+  ],
+  [
+   429.97,
+   3884,
+   21.448
+  ],
+  [
+   439.95,
+   3884,
+   21.448
+  ],
+  [
+   449.97,
+   3884,
+   21.448
+  ],
+  [
+   459.98,
+   3884,
+   21.448
+  ],
+  [
+   469.96,
+   3884,
+   21.448
+  ],
+  [
+   480.05,
+   3884,
+   21.448
+  ],
+  [
+   490.07,
+   3884,
+   21.448
+  ],
+  [
+   500.07,
+   3884,
+   21.448
+  ],
+  [
+   526.3,
+   3884,
+   21.448
+  ],
+  [
+   536.36,
+   3884,
+   21.448
+  ],
+  [
+   546.3,
+   3884,
+   21.448
+  ],
+  [
+   556.3,
+   3884,
+   21.448
+  ],
+  [
+   566.31,
+   3884,
+   21.448
+  ],
+  [
+   576.36,
+   3884,
+   21.448
+  ],
+  [
+   586.35,
+   3884,
+   21.448
+  ],
+  [
+   596.38,
+   3884,
+   21.448
+  ],
+  [
+   606.39,
+   3884,
+   21.448
+  ],
+  [
+   616.39,
+   3884,
+   21.448
+  ],
+  [
+   626.38,
+   3897,
+   21.52
+  ],
+  [
+   636.4,
+   3897,
+   21.52
+  ],
+  [
+   663.39,
+   3897,
+   21.52
+  ],
+  [
+   673.41,
+   3897,
+   21.52
+  ],
+  [
+   683.41,
+   3900,
+   21.536
+  ],
+  [
+   693.44,
+   3900,
+   21.536
+  ],
+  [
+   703.44,
+   3900,
+   21.536
+  ],
+  [
+   713.43,
+   3900,
+   21.536
+  ],
+  [
+   723.43,
+   3900,
+   21.536
+  ],
+  [
+   733.42,
+   3900,
+   21.536
+  ],
+  [
+   743.46,
+   3900,
+   21.536
+  ],
+  [
+   753.52,
+   3900,
+   21.536
+  ],
+  [
+   763.5,
+   3900,
+   21.536
+  ],
+  [
+   773.62,
+   3900,
+   21.536
+  ],
+  [
+   783.69,
+   3900,
+   21.536
+  ],
+  [
+   815.29,
+   3900,
+   21.536
+  ],
+  [
+   825.3,
+   3900,
+   21.536
+  ],
+  [
+   835.29,
+   3900,
+   21.536
+  ],
+  [
+   845.29,
+   3900,
+   21.536
+  ],
+  [
+   855.29,
+   3900,
+   21.536
+  ],
+  [
+   865.3,
+   3900,
+   21.536
+  ],
+  [
+   875.3,
+   3900,
+   21.536
+  ],
+  [
+   885.3,
+   3900,
+   21.536
+  ],
+  [
+   895.28,
+   3900,
+   21.536
+  ],
+  [
+   905.3,
+   3900,
+   21.536
+  ],
+  [
+   915.29,
+   3900,
+   21.536
+  ],
+  [
+   925.29,
+   3900,
+   21.536
+  ],
+  [
+   935.33,
+   3900,
+   21.536
+  ],
+  [
+   945.29,
+   3900,
+   21.536
+  ],
+  [
+   955.28,
+   3900,
+   21.536
+  ],
+  [
+   965.29,
+   3900,
+   21.536
+  ],
+  [
+   993.43,
+   3900,
+   21.536
+  ],
+  [
+   1003.39,
+   3900,
+   21.536
+  ],
+  [
+   1013.38,
+   3900,
+   21.536
+  ],
+  [
+   1023.37,
+   3900,
+   21.536
+  ],
+  [
+   1033.38,
+   3900,
+   21.536
+  ],
+  [
+   1043.39,
+   3900,
+   21.536
+  ],
+  [
+   1053.4,
+   3900,
+   21.536
+  ],
+  [
+   1063.39,
+   3900,
+   21.536
+  ],
+  [
+   1073.38,
+   3900,
+   21.536
+  ],
+  [
+   1083.41,
+   3900,
+   21.536
+  ],
+  [
+   1093.36,
+   3900,
+   21.536
+  ],
+  [
+   1103.37,
+   3900,
+   21.536
+  ],
+  [
+   1113.38,
+   3900,
+   21.536
+  ],
+  [
+   1123.39,
+   3900,
+   21.536
+  ],
+  [
+   1133.37,
+   3900,
+   21.536
+  ],
+  [
+   1143.4,
+   3900,
+   21.536
+  ],
+  [
+   1153.39,
+   3900,
+   21.536
+  ],
+  [
+   1163.36,
+   3900,
+   21.536
+  ],
+  [
+   1205.23,
+   3900,
+   21.536
+  ],
+  [
+   1215.26,
+   3900,
+   21.536
+  ],
+  [
+   1225.27,
+   3900,
+   21.536
+  ],
+  [
+   1235.23,
+   3900,
+   21.536
+  ],
+  [
+   1245.24,
+   3900,
+   21.536
+  ],
+  [
+   1255.24,
+   3900,
+   21.536
+  ],
+  [
+   1265.25,
+   3900,
+   21.536
+  ],
+  [
+   1275.29,
+   3900,
+   21.536
+  ],
+  [
+   1285.3,
+   3900,
+   21.536
+  ],
+  [
+   1295.32,
+   3900,
+   21.536
+  ],
+  [
+   1305.3,
+   3900,
+   21.536
+  ],
+  [
+   1315.3,
+   3900,
+   21.536
+  ],
+  [
+   1325.3,
+   3900,
+   21.536
+  ],
+  [
+   1362.86,
+   3900,
+   21.536
+  ],
+  [
+   1372.86,
+   3902,
+   21.547
+  ],
+  [
+   1382.87,
+   3902,
+   21.547
+  ],
+  [
+   1392.87,
+   3902,
+   21.547
+  ],
+  [
+   1402.87,
+   3902,
+   21.547
+  ],
+  [
+   1412.87,
+   3902,
+   21.547
+  ],
+  [
+   1422.9,
+   3902,
+   21.547
+  ],
+  [
+   1432.91,
+   3902,
+   21.547
+  ],
+  [
+   1442.91,
+   3902,
+   21.547
+  ],
+  [
+   1452.94,
+   3902,
+   21.547
+  ],
+  [
+   1470.67,
+   3902,
+   21.547
+  ],
+  [
+   1480.65,
+   3902,
+   21.547
+  ],
+  [
+   1490.67,
+   3902,
+   21.547
+  ],
+  [
+   1500.68,
+   3902,
+   21.547
+  ],
+  [
+   1510.66,
+   3902,
+   21.547
+  ],
+  [
+   1520.67,
+   3902,
+   21.547
+  ],
+  [
+   1530.68,
+   3902,
+   21.547
+  ],
+  [
+   1540.69,
+   3902,
+   21.547
+  ],
+  [
+   1550.67,
+   3902,
+   21.547
+  ],
+  [
+   1560.67,
+   3904,
+   21.558
+  ],
+  [
+   1570.68,
+   3904,
+   21.558
+  ],
+  [
+   1580.68,
+   3904,
+   21.558
+  ],
+  [
+   1590.68,
+   3904,
+   21.558
+  ],
+  [
+   1600.68,
+   3904,
+   21.558
+  ],
+  [
+   1610.67,
+   3904,
+   21.558
+  ],
+  [
+   1620.67,
+   3904,
+   21.558
+  ],
+  [
+   1655.15,
+   3904,
+   21.558
+  ],
+  [
+   1665.15,
+   3904,
+   21.558
+  ],
+  [
+   1675.18,
+   3904,
+   21.558
+  ],
+  [
+   1685.16,
+   3904,
+   21.558
+  ],
+  [
+   1695.15,
+   3904,
+   21.558
+  ],
+  [
+   1705.18,
+   3904,
+   21.558
+  ],
+  [
+   1715.24,
+   3904,
+   21.558
+  ],
+  [
+   1725.25,
+   3904,
+   21.558
+  ],
+  [
+   1735.33,
+   3904,
+   21.558
+  ],
+  [
+   1753.08,
+   3904,
+   21.558
+  ],
+  [
+   1763.11,
+   3904,
+   21.558
+  ],
+  [
+   1773.08,
+   3904,
+   21.558
+  ],
+  [
+   1783.1,
+   3904,
+   21.558
+  ],
+  [
+   1793.11,
+   3904,
+   21.558
+  ],
+  [
+   1801.49,
+   3904,
+   21.558
+  ]
+ ],
+ "coverage_by_package": {
+  "github.com/rqlite/rqlite/v10/auth": [
+   2,
+   70
+  ],
+  "github.com/rqlite/rqlite/v10/auto": [
+   0,
+   23
+  ],
+  "github.com/rqlite/rqlite/v10/auto/aws": [
+   0,
+   72
+  ],
+  "github.com/rqlite/rqlite/v10/auto/backup": [
+   10,
+   117
+  ],
+  "github.com/rqlite/rqlite/v10/auto/file": [
+   0,
+   86
+  ],
+  "github.com/rqlite/rqlite/v10/auto/gcp": [
+   0,
+   195
+  ],
+  "github.com/rqlite/rqlite/v10/auto/gcp/jws": [
+   0,
+   70
+  ],
+  "github.com/rqlite/rqlite/v10/auto/restore": [
+   6,
+   110
+  ],
+  "github.com/rqlite/rqlite/v10/cdc": [
+   16,
+   512
+  ],
+  "github.com/rqlite/rqlite/v10/cdc/json": [
+   0,
+   45
+  ],
+  "github.com/rqlite/rqlite/v10/cdc/regexp": [
+   0,
+   28
+  ],
+  "github.com/rqlite/rqlite/v10/cluster": [
+   242,
+   817
+  ],
+  "github.com/rqlite/rqlite/v10/cluster/disco": [
+   0,
+   51
+  ],
+  "github.com/rqlite/rqlite/v10/cluster/proto": [
+   55,
+   431
+  ],
+  "github.com/rqlite/rqlite/v10/cmd/rqlited": [
+   350,
+   712
+  ],
+  "github.com/rqlite/rqlite/v10/command": [
+   44,
+   156
+  ],
+  "github.com/rqlite/rqlite/v10/command/chunking": [
+   5,
+   94
+  ],
+  "github.com/rqlite/rqlite/v10/command/encoding": [
+   58,
+   162
+  ],
+  "github.com/rqlite/rqlite/v10/command/proto": [
+   123,
+   796
+  ],
+  "github.com/rqlite/rqlite/v10/command/sql": [
+   22,
+   145
+  ],
+  "github.com/rqlite/rqlite/v10/db": [
+   679,
+   1627
+  ],
+  "github.com/rqlite/rqlite/v10/db/extensions": [
+   24,
+   69
+  ],
+  "github.com/rqlite/rqlite/v10/db/humanize": [
+   11,
+   35
+  ],
+  "github.com/rqlite/rqlite/v10/db/querylog": [
+   0,
+   60
+  ],
+  "github.com/rqlite/rqlite/v10/db/wal": [
+   154,
+   260
+  ],
+  "github.com/rqlite/rqlite/v10/http": [
+   421,
+   1349
+  ],
+  "github.com/rqlite/rqlite/v10/http/url": [
+   0,
+   20
+  ],
+  "github.com/rqlite/rqlite/v10/internal/fsutil": [
+   64,
+   162
+  ],
+  "github.com/rqlite/rqlite/v10/internal/progress": [
+   19,
+   33
+  ],
+  "github.com/rqlite/rqlite/v10/internal/random": [
+   1,
+   27
+  ],
+  "github.com/rqlite/rqlite/v10/internal/rarchive": [
+   0,
+   147
+  ],
+  "github.com/rqlite/rqlite/v10/internal/rarchive/flate": [
+   0,
+   16
+  ],
+  "github.com/rqlite/rqlite/v10/internal/rarchive/zstd": [
+   0,
+   48
+  ],
+  "github.com/rqlite/rqlite/v10/internal/rsum": [
+   15,
+   76
+  ],
+  "github.com/rqlite/rqlite/v10/internal/rsync": [
+   103,
+   229
+  ],
+  "github.com/rqlite/rqlite/v10/internal/rtls": [
+   0,
+   162
+  ],
+  "github.com/rqlite/rqlite/v10/otlp": [
+   0,
+   92
+  ],
+  "github.com/rqlite/rqlite/v10/proxy": [
+   27,
+   145
+  ],
+  "github.com/rqlite/rqlite/v10/queue": [
+   19,
+   71
+  ],
+  "github.com/rqlite/rqlite/v10/snapshot": [
+   557,
+   1403
+  ],
+  "github.com/rqlite/rqlite/v10/snapshot/plan": [
+   64,
+   201
+  ],
+  "github.com/rqlite/rqlite/v10/snapshot/proto": [
+   27,
+   93
+  ],
+  "github.com/rqlite/rqlite/v10/snapshot/sidecar": [
+   19,
+   39
+  ],
+  "github.com/rqlite/rqlite/v10/store": [
+   605,
+   1855
+  ],
+  "github.com/rqlite/rqlite/v10/store/log": [
+   9,
+   30
+  ],
+  "github.com/rqlite/rqlite/v10/store/throttler": [
+   13,
+   42
+  ],
+  "github.com/rqlite/rqlite/v10/tcp": [
+   81,
+   140
+  ],
+  "github.com/rqlite/rqlite/v10/tcp/pool": [
+   52,
+   87
+  ],
+  "github.com/rqlite/sql": [
+   7,
+   4899
+  ]
+ },
+ "counters": {
+  "stmts_write": 664228,
+  "err:disallowed pragma": 1819,
+  "err:table vt_ has no column named rank": 4480,
+  "err:SQL logic error": 894,
+  "err:no such table: sqlite_stat_": 6006,
+  "err:unrecognized token: _": 515,
+  "err:no such column: ": 5,
+  "stmts_read": 199747,
+  "err:rtree constraint failed: rt_.(c_<=c_)": 1431,
+  "err:UNIQUE constraint failed: rt_.c_": 1028,
+  "err:json_object() labels must be TEXT": 198,
+  "err:bad JSON path: _": 501,
+  "err:JSON cannot hold BLOB values": 120,
+  "err:not authorized": 272,
+  "err:malformed JSON": 605,
+  "err:connection error: (_, RemoteDisconnected(_))": 1,
+  "err:connection error: HTTPConnectionPool(host=_, port=_): Max retries exceeded with ": 32,
+  "err:UNIQUE constraint failed: index _": 474,
+  "skipped_known_crash": 191,
+  "err:unable to use function highlight in the requested context": 151,
+  "err:no such column: -_": 18,
+  "err:UNIQUE constraint failed: t_.c_": 87,
+  "err:CHECK constraint failed: (((UPPER(c_), ((c_) ISNULL), CASE c_  WHEN c_ THEN c_ W": 15,
+  "err:ON CONFLICT clause does not match any PRIMARY KEY or UNIQUE constraint": 28,
+  "err:_ may not be used with a contentless fts_ table": 83,
+  "err:non-deterministic functions prohibited in partial index WHERE clauses": 23,
+  "err:non-deterministic functions prohibited in index expressions": 68,
+  "err:CHECK constraint failed: (json_patch(c_, c_) IN ())": 55,
+  "err:CHECK constraint failed: (- (((c_) NOT BETWEEN (c_) AND (_._))))": 45,
+  "err:CHECK constraint failed: COALESCE((c_ IN (c_)), (c_ IN ()))": 8,
+  "err:ESCAPE expression must be a single character": 4,
+  "err:no such column: \uae70\\": 4,
+  "err:NOT NULL constraint failed: t_.c_": 63,
+  "err:no such column: _": 8,
+  "err:no such column: M_*E": 4,
+  "err:CHECK constraint failed: (((((c_ IN ()))OR(((c_) NOT BETWEEN (c_) AND (c_)))))AN": 15,
+  "err:no such column: _G\uf7dcPZ<~": 3,
+  "err:constraint failed": 21,
+  "err:table vt_ has _ columns but _ values were supplied": 78,
+  "err:no such column: TJ/P": 3,
+  "err:unsafe use of load_extension()": 11,
+  "err:CHECK constraint failed: (((c_ IN (c_)))GLOB(CASE c_  WHEN c_ THEN c_ ELSE c_ EN": 10,
+  "err:CHECK constraint failed: CASE c_  WHEN c_ THEN c_ WHEN c_ THEN c_ WHEN c_ THEN c": 1,
+  "err:CHECK constraint failed: x_ COLLATE RTRIM": 6,
+  "err:CHECK constraint failed: CAST(c_ AS INTEGER) COLLATE RTRIM": 2,
+  "err:no such column: _*": 1,
+  "err:CHECK constraint failed: ((c_) IS FALSE)": 2,
+  "err:foreign key mismatch - _ referencing _": 72,
+  "err:CHECK constraint failed: ((((c_) ISNULL)) BETWEEN (LIKELY(DISTINCT c_)) AND ((((": 7,
+  "err:CHECK constraint failed: (CAST(c_ AS TEXT) IN ())": 1,
+  "err:CHECK constraint failed: ((NULL) NOT NULL)": 13,
+  "err:unable to identify the object to be reindexed": 5,
+  "err:CHECK constraint failed: ((((((c_)OR(c_)))AND(c_))) NOT BETWEEN (((c_)-(_._))) A": 3,
+  "err:CHECK constraint failed: c_": 12,
+  "err:LIMIT clause should come after UNION ALL not before": 2,
+  "err:no such column: _._": 2,
+  "err:CHECK constraint failed: ((((c_) NOT BETWEEN (c_) AND (c_))) BETWEEN (UNLIKELY(c": 20,
+  "err:CHECK constraint failed: ((((((((c_)OR(c_)))AND(c_)))AND(c_)))OR(c_)) COLLATE NO": 9,
+  "err:CHECK constraint failed: (c_ COLLATE NOCASE IN ())": 7,
+  "err:CHECK constraint failed: ((CAST(c_ AS INTEGER))OR(((((c_)OR(c_)))OR(c_))))": 14,
+  "err:CHECK constraint failed: CASE WHEN CASE WHEN c_ THEN c_ ELSE c_ END THEN (((c_, ": 7,
+  "err:no such table: t_": 42,
+  "err:no such table: main.t_": 1
+ },
+ "unique_findings": 6,
+ "findings": [
+  {
+   "t": 25.78,
+   "oracle": "conn_error",
+   "signature": "write",
+   "stmt": "INSERT INTO vt0(vt0) VALUES('automerge=10')",
+   "count": 33
+  },
+  {
+   "t": 25.91,
+   "oracle": "conn_error",
+   "signature": "read",
+   "stmt": [
+    "SELECT (((+ (vt0.c0))) NOT BETWEEN (((vt0.c0)*(vt0.c0))) AND ((vt0.c0 IN ()))), CHAR((vt0.c0 IN ()), CASE WHEN vt0.c0 THEN vt0.c0 WHEN vt0.c0 THEN vt0.c0 WHEN vt0.c0 THEN vt0.c0 ELSE 0.8601998228926547 END, vt0.c0), ((((vt0.c0)) BETWEEN ((vt0.c0)) AND ((vt0.c0))) IN (((vt0.c0)||(vt0.c0)))) FROM vt0 WHERE ((- (json_type(vt0.c0))));SELECT ALL COUNT(vt0.c0 COLLATE NOCASE) COLLATE BINARY FROM vt0 WHERE (((vt0.c0)>(UPPER(vt0.c0))))",
+    "SELECT DISTINCT '-199106853' FROM vt0 ORDER BY ((((vt0.c0) NOT BETWEEN (vt0.c0) AND (vt0.c0)))LIKE(json_remove(vt0.c0, vt0.c0, vt0.c0, vt0.c0)));SELECT DISTINCT ((((((((vt0.c0 COLLATE NOCASE)OR(vt0.c0)))AND(((vt0.c0) IS FALSE))))AND((vt0.c0 IN (x'70f3')))))AND(vt0.c0 COLLATE RTRIM)), CAST(COALESCE(DISTINCT vt0.c0, vt0.c0, vt0.c0, vt0.c0) AS NUMERIC), 0.7971964292969839 FROM vt0",
+    "SELECT DISTINCT (~ (((NULL) IS FALSE))) FROM vt0 WHERE (NULL) GROUP BY ((((((vt0.c0)OR(vt0.c0)))AND(vt0.c0))) BETWEEN (((((((((vt0.c0)AND(vt0.c0)))OR(vt0.c0)))OR(vt0.c0)))OR(vt0.c0))) AND (CASE vt0.c0  WHEN vt0.c0 THEN NULL END))",
+    "SELECT DISTINCT (- ((- (vt0.c0)))) FROM vt0",
+    "SELECT DISTINCT (((0.5153475985527589) IS TRUE) IN ()) FROM vt0",
+    "SELECT ((((vt0.c0)&(vt0.c0)))<(((((((((((((vt0.c0)OR(vt0.c0)))AND(vt0.c0)))AND(vt0.c0)))AND(vt0.c0)))OR('')))OR(vt0.c0)))) FROM vt0",
+    "SELECT DISTINCT FIRST_VALUE(((((vt0.c0) NOT BETWEEN (vt0.c0) AND (vt0.c0)))==(((vt0.c0) BETWEEN (vt0.c0) AND (0Xffffffffe15bf6d7))))) OVER () FROM vt0 WHERE ((- (vt0.c0 COLLATE BINARY)))",
+    "SELECT DISTINCT LIKELIHOOD((('6u{') NOT NULL), 0.16901116771513225) FROM vt0 GROUP BY vt0.c0 ORDER BY CAST(vt0.c0 AS BLOB) COLLATE RTRIM DESC",
+    "SELECT (vt0.c0 COLLATE RTRIM IN ()), ((((vt0.c0 COLLATE NOCASE)OR(((vt0.c0) NOT BETWEEN (vt0.c0) AND (vt0.c0)))))AND(((vt0.c0)IS NOT('')))), AVG(TYPEOF(vt0.c0)) OVER () FROM vt0 WHERE (TRIM(DISTINCT ((vt0.c0) IS FALSE)))",
+    "SELECT ALL CAST((((vt0.c0))<>((vt0.c0))) AS TEXT) FROM vt0 WHERE (x'')",
+    "SELECT DISTINCT GROUP_CONCAT(MIN(CASE vt0.c0  WHEN vt0.c0 THEN vt0.c0 WHEN '' THEN vt0.c0 WHEN vt0.c0 THEN vt0.c0 END)) FROM vt0;SELECT DISTINCT CAST((((vt0.c0))>((vt0.c0))) AS TEXT) FROM vt0 WHERE (((((vt0.c0)) BETWEEN ((vt0.c0)) AND ((vt0.c0))) IN (vt0.c0 COLLATE NOCASE, ((vt0.c0)IS NOT(vt0.c0))))) LIMIT -1688427445",
+    "SELECT DISTINCT ((((vt0.c0)IS(vt0.c0)))<<(((vt0.c0) ISNULL))), ((((((vt0.c0)<=(NULL)))AND(((vt0.c0) BETWEEN (vt0.c0) AND (vt0.c0)))))AND((NOT (vt0.c0)))), CAST(vt0.c0 AS INTEGER) FROM vt0 WHERE (CAST('103222701' AS REAL))",
+    "SELECT AVG(TRIM(DISTINCT vt0.c0, vt0.c0)) FROM vt0 WHERE (CASE ((((vt0.c0)AND(vt0.c0)))AND(vt0.c0))  WHEN ((vt0.c0) NOT BETWEEN (vt0.c0) AND (vt0.c0)) THEN vt0.c0 ELSE ((vt0.c0) BETWEEN (vt0.c0) AND (vt0.c0)) END)",
+    "SELECT DISTINCT (((0.19265832629043445))>(((((NULL)) NOT BETWEEN ((0.9332341160562816)) AND ((vt0.c0)))))) FROM vt0",
+    "SELECT DISTINCT AVG((((vt0.c0)) NOT BETWEEN ((vt0.c0)) AND ((vt0.c0)))), ((vt0.c0)|(vt0.c0)) COLLATE NOCASE, LIKE(vt0.c0, CASE WHEN x'' THEN vt0.c0 WHEN vt0.c0 THEN vt0.c0 WHEN vt0.c0 THEN vt0.c0 END) FROM vt0 WHERE (CAST(0.21328760327153307 AS TEXT))",
+    "SELECT DISTINCT ((((MIN(vt0.c0))OR(vt0.c0)))AND('')) FROM vt0 WHERE (NULL)",
+    "SELECT ALL ((vt0.c0)<=(vt0.c0)) COLLATE NOCASE FROM vt0 WHERE ('8nry\\nOJ')",
+    "SELECT ALL SUM(((((((((vt0.c0)AND(vt0.c0)))AND(vt0.c0)))OR(vt0.c0)))AND(vt0.c0))) FROM vt0 WHERE (((vt0.c0 COLLATE NOCASE)LIKE((vt0.c0 IN (vt0.c0)))))",
+    "SELECT ((vt0.c0 COLLATE BINARY) IS TRUE), IFNULL(vt0.c0 COLLATE RTRIM, ((vt0.c0)OR(vt0.c0))), ((MAX(vt0.c0)) BETWEEN (x'') AND (UPPER(vt0.c0))) FROM vt0 WHERE (0.42172132898402015) LIMIT -1388928516",
+    "SELECT (((((((((((vt0.c0)AND(vt0.c0)))OR(vt0.c0)))AND(vt0.c0)))OR(vt0.c0))))>((CAST(0.6030331247426693 AS REAL)))), ((((vt0.c0)|(vt0.c0))) IS FALSE), COUNT(*) FILTER(WHERE UNLIKELY(-362066085)) OVER () FROM vt0"
+   ],
+   "count": 10
+  },
+  {
+   "t": 25.91,
+   "oracle": "crash",
+   "signature": ":32 persisted full snapshot 2-1298-1796803412679 in 747.708\u00b5s\n[store] 2026/12/09 16:03:41 fatal error applying command at index 3363 - aborting to prevent divergence between nodes: database is locked\n",
+   "crashes": [
+    {
+     "node": "n1",
+     "exit_code": 1,
+     "panic": true,
+     "log_tail": "[store] 2026/12/09 16:03:32 full snapshot created in 831.458\u00b5s on node ID n1\n[store] 2026/12/09 16:03:32 persisted full snapshot 2-1298-1796803412679 in 747.708\u00b5s\n[store] 2026/12/09 16:03:41 fatal error applying command at index 3363 - aborting to prevent divergence between nodes: database is locked\n"
+    },
+    {
+     "node": "n2",
+     "exit_code": 1,
+     "panic": true,
+     "log_tail": "[store] 2026/12/09 16:03:41 fatal error applying command at index 3363 - aborting to prevent divergence between nodes: database is locked\n"
+    },
+    {
+     "node": "n3",
+     "exit_code": 1,
+     "panic": true,
+     "log_tail": "[store] 2026/12/09 16:03:41 fatal error applying command at index 3363 - aborting to prevent divergence between nodes: database is locked\n"
+    }
+   ],
+   "stmts": [
+    "REINDEX",
+    "INSERT OR FAIL INTO vt0 VALUES ('818257905'), ('o!\t\u3712'), (x'cb6c')",
+    "INSERT INTO vt0(vt0, rank) VALUES('merge', -1089977941);\\n",
+    "INSERT INTO vt0(vt0, rank) VALUES('merge', -1790849762);\\n",
+    "INSERT INTO vt0(vt0, rank) VALUES('crisismerge', 1021424389)",
+    "INSERT INTO vt0(vt0, rank) VALUES('pgsz', '17450')",
+    "INSERT INTO vt0(vt0, rank) VALUES('rank', 'bm25(10.0, 5.0)')",
+    "INSERT INTO vt0(vt0, rank) VALUES('merge', 114521115);\\n",
+    "INSERT INTO vt0(vt0, rank) VALUES('crisismerge', 892413748)",
+    "INSERT INTO vt0(vt0) VALUES('rebuild')",
+    "INSERT OR IGNORE INTO vt0 VALUES (x''), (NULL), (779126226)",
+    "PRAGMA short_column_names = true",
+    "DELETE FROM sqlite_stat1 WHERE ((NULL COLLATE BINARY)+((((0.38501638671180083))==(('683278096')))))",
+    "INSERT INTO vt0(vt0, rank) VALUES('rank', 'bm25(10.0, 5.0)')",
+    "INSERT INTO vt0(vt0, rank) VALUES('merge', -397997878);\\n",
+    "INSERT INTO vt0(vt0) VALUES('automerge=15')",
+    "INSERT OR IGNORE INTO vt0 VALUES (x'')",
+    "PRAGMA main.ignore_check_constraints = false",
+    "INSERT OR FAIL INTO vt0(c0) VALUES (NULL), ('-1813253243'), (0.07617716449734235)",
+    "INSERT INTO vt0(vt0) VALUES('integrity-check')"
+   ],
+   "count": 1
+  },
+  {
+   "t": 57.98,
+   "oracle": "http5xx",
+   "signature": "json: error calling MarshalJSON for type *http.DBResults: json: unsupported valu",
+   "stmt": [
+    "SELECT DISTINCT ((CAST(vt0.c1 AS NUMERIC))GLOB((('-497461848')LIKE(x'')))) FROM vt0",
+    "SELECT DISTINCT NULL FROM vt0 WHERE ((+ (((vt0.c0) NOT BETWEEN (vt0.c1) AND (vt0.c1)))))",
+    "SELECT DISTINCT TYPEOF(DISTINCT CAST(vt0.c1 AS REAL)), (((((vt0.c1)%(vt0.c1))))>=((((NULL)<>(vt0.c1))))), (NOT (((((vt0.c1)OR(vt0.c1)))AND(vt0.c0)))) FROM vt0 WHERE ((- ((vt0.c0 IN ()))))",
+    "SELECT ((vt0.c0) BETWEEN (ABS(vt0.c1)) AND (vt0.c0 COLLATE NOCASE)), HEX(DISTINCT CAST(vt0.c0 AS NUMERIC)), HEX(DISTINCT vt0.c1), (((~ (vt0.c1)))>((((vt0.c0))>=((vt0.c1))))), (((vt0.c0)) NOT BETWEEN ((((((((((vt0.c1)OR(vt0.c1)))AND(vt0.c0)))AND(vt0.c1)))AND(vt0.c0)))) AND ((CAST(vt0.c1 AS BLOB)))) FROM vt0 WHERE ((~ ((((vt0.c1)) NOT BETWEEN ((vt0.c1)) AND ((vt0.c0))))))",
+    "SELECT DISTINCT (~ (NULL)) FROM vt0 WHERE ((((((~ (vt0.c0)))OR(((vt0.c0) NOT BETWEEN (vt0.c0) AND (vt0.c1)))))OR(((vt0.c1) IS TRUE))))",
+    "SELECT ((vt0.c0 COLLATE NOCASE)>=(((vt0.c1) IS TRUE))), LEAD(((vt0.c0 COLLATE RTRIM)+(((vt0.c0)%(vt0.c0)))), (((vt0.c1)) BETWEEN ((COALESCE(DISTINCT vt0.c1, vt0.c0))) AND ((((vt0.c0)>=(vt0.c1))))), (((+ (vt0.c0)))<((((vt0.c0)) NOT BETWEEN ((vt0.c0)) AND ((vt0.c1)))))) OVER (), (x'' IN ((((vt0.c1))>((vt0.c0))), CASE WHEN vt0.c0 THEN vt0.c0 WHEN vt0.c0 THEN vt0.c0 WHEN vt0.c1 THEN vt0.c1 END)), (((vt0.c0)) NOT BETWEEN ((CASE WHEN NULL THEN 0.8335802715109356 ELSE vt0.c1 END)) AND ((vt0.c1))), ((('-374205535') NOT NULL) IN (((vt0.c0)IS(vt0.c0)))) FROM vt0",
+    "SELECT ((((((((((((CASE vt0.c0  WHEN NULL THEN vt0.c0 WHEN vt0.c1 THEN vt0.c1 WHEN vt0.c1 THEN vt0.c1 END)AND((NOT (vt0.c0)))))AND(((vt0.c0)-(vt0.c1)))))OR(vt0.c0 COLLATE NOCASE)))AND((vt0.c1 IN (vt0.c0)))))OR(CASE vt0.c1  WHEN vt0.c0 THEN vt0.c0 ELSE vt0.c0 END)))AND((vt0.c1 IN ()))) FROM vt0 WHERE ((((vt0.c1)) BETWEEN ((STRFTIME(vt0.c1, vt0.c1, vt0.c1, vt0.c0, vt0.c1))) AND ((vt0.c0 COLLATE NOCASE)))) UNION SELECT DISTINCT NTH_VALUE(rtreenode(vt0.c0, ((vt0.c1) BETWEEN (vt0.c0) AND (vt0.c0))), ((((vt0.c1 IN (vt0.c0))))<((TRIM(vt0.c1))))) OVER () FROM vt0 WHERE ((((vt0.c0 IN ())) BETWEEN (CASE WHEN vt0.c1 THEN vt0.c1 WHEN vt0.c1 THEN vt0.c0 WHEN vt0.c1 THEN vt0.c0 ELSE vt0.c1 END) AND (IFNULL(vt0.c0, vt0.c1))))",
+    "SELECT ALL '-2050071294', (+ (((vt0.c0) NOT BETWEEN (vt0.c1) AND (vt0.c0)))), (((vt0.c0, LIKELIHOOD(DISTINCT vt0.c0, 0.01589091086294292), ((vt0.c1) NOT BETWEEN (vt0.c1) AND (vt0.c0))))>=((GROUP_CONCAT(vt0.c0), x'', vt0.c1))), MAX(vt0.c1), ((((vt0.c0) BETWEEN (vt0.c0) AND (vt0.c1)))|(((vt0.c0)<<(vt0.c0)))) FROM vt0 WHERE (vt0.c1 COLLATE NOCASE)",
+    "SELECT ((HEX(vt0.c0))+(((vt0.c0)<(vt0.c1)))) FROM vt0 GROUP BY ROUND(IFNULL(DISTINCT 817824711, vt0.c0), (((vt0.c0))<((vt0.c0)))), vt0.c0, NULLIF(vt0.c1 COLLATE RTRIM, ((vt0.c0) BETWEEN (vt0.c1) AND (vt0.c1)))",
+    "SELECT ALL ((((vt0.c1) IS FALSE)) NOT BETWEEN (((((vt0.c0)OR(vt0.c1)))AND(vt0.c1))) AND ((vt0.c0 IN ()))) FROM vt0 WHERE (CASE WHEN CASE WHEN vt0.c1 THEN vt0.c1 WHEN vt0.c0 THEN vt0.c1 WHEN NULL THEN vt0.c1 ELSE '-1852678159' END THEN (((vt0.c1))>((vt0.c1))) ELSE (((vt0.c1, '714689859', vt0.c1, vt0.c0, vt0.c0))>=((vt0.c1, vt0.c0, vt0.c0, vt0.c0, vt0.c0))) END)",
+    "SELECT DISTINCT ((((vt0.c0)*(vt0.c1))) IS FALSE) FROM vt0 WHERE (0.7781579618287393)",
+    "SELECT DISTINCT vt0.c0, CAST(CASE WHEN vt0.c1 THEN 0.805020350652569 ELSE vt0.c0 END AS TEXT), 0.9672594713088352 FROM vt0 WHERE (vt0.c0) ORDER BY ((((((vt0.c1)AND(vt0.c1)))AND(vt0.c1)))<<(CASE WHEN vt0.c0 THEN vt0.c0 WHEN vt0.c1 THEN vt0.c0 WHEN vt0.c1 THEN vt0.c0 WHEN vt0.c1 THEN x'' WHEN vt0.c0 THEN vt0.c1 END))  NULLS LAST, (('693597417') BETWEEN (CAST(vt0.c0 AS REAL)) AND (((vt0.c1) NOT BETWEEN ('/i900(iYn') AND (vt0.c1)))) ASC  NULLS LAST, ((CAST(vt0.c0 AS NUMERIC))+(((vt0.c0)LIKE(vt0.c0)))) DESC  NULLS LAST LIMIT -1926930014",
+    "SELECT DISTINCT (((vt0.c0, '', vt0.c0, vt0.c1, vt0.c1)) NOT BETWEEN (((((-1.659385674E9)) NOT BETWEEN ((vt0.c1)) AND ((vt0.c0))), ((vt0.c1) BETWEEN (vt0.c0) AND (vt0.c1)), ((((vt0.c0)AND(vt0.c0)))AND(vt0.c1)), (vt0.c0 IN ()), '1514417123')) AND ((((vt0.c0)LIKE(vt0.c0)), vt0.c1 COLLATE NOCASE, LIKELIHOOD(DISTINCT 0.446372283677134, 0.6471685226955167), MIN(vt0.c0), (vt0.c1 IN (vt0.c1))))), ((((vt0.c1) BETWEEN (0.4562029363056389) AND (vt0.c0))) BETWEEN ((- (vt0.c0))) AND (((vt0.c0)>>(vt0.c0)))), ((vt0.c1) NOT BETWEEN (vt0.c1) AND ('2139030988')) COLLATE NOCASE COLLATE RTRIM FROM vt0",
+    "SELECT ((((((((((vt0.c1)OR(vt0.c0)))OR(vt0.c0)))OR(vt0.c1)))AND(vt0.c1)))LIKE(((((vt0.c1)OR(vt0.c0)))AND(vt0.c1)))) FROM vt0 WHERE ((((((vt0.c1 IN ()))AND(CAST(vt0.c0 AS REAL))))OR(CASE vt0.c0  WHEN vt0.c0 THEN vt0.c0 END)))",
+    "SELECT DISTINCT (((0.7734047006719964)) NOT BETWEEN ((((vt0.c0)AND(vt0.c1)))) AND (((- (vt0.c1))))) FROM vt0",
+    "SELECT DISTINCT ((SQLITE_VERSION()) IS FALSE) FROM vt0",
+    "SELECT LAST_VALUE(((((CAST(vt0.c1 AS TEXT))OR((((vt0.c1))>=((vt0.c0))))))OR(vt0.c1))) OVER ( PARTITION BY CAST(0.811371524253441 AS INTEGER), vt0.c1) FROM vt0 WHERE (CAST(vt0.c1 AS TEXT) COLLATE RTRIM)",
+    "SELECT (((NULL)) NOT BETWEEN ((CASE WHEN vt0.c1 THEN vt0.c1 END)) AND ((((vt0.c1)IS NOT(vt0.c1))))) FROM vt0",
+    "SELECT (((825755944 IN ())) NOT BETWEEN (CAST(vt0.c1 AS REAL)) AND (AVG(vt0.c1))) FROM vt0 WHERE (((CASE WHEN vt0.c0 THEN vt0.c1 END) ISNULL))",
+    "SELECT DISTINCT (((vt0.c1)) BETWEEN ((((vt0.c1) NOT BETWEEN (vt0.c0) AND (vt0.c1)))) AND (((((vt0.c1))<>((vt0.c0)))))), (- (vt0.c0)), SUM(((vt0.c0)/(NULL))) FROM vt0 WHERE (NULL) LIMIT 150416797 OFFSET -892320446"
+   ],
+   "body": "json: error calling MarshalJSON for type *http.DBResults: json: unsupported value: +Inf\n",
+   "count": 73
+  },
+  {
+   "t": 101.73,
+   "oracle": "divergence_known",
+   "signature": "rt0,rt0_node,rt0_rowid|localtime_modifier",
+   "diff": {
+    "converged": true,
+    "digests": {
+     "n1": "516d61d2cd8c3b53",
+     "n2": "0ea5c9ae8130f076",
+     "n3": "a47af46251ceeac7"
+    },
+    "leader": "n1",
+    "tables": {
+     "rt0": {
+      "n2": {
+       "leader": [
+        "[0, 0, 0, 0, 0, null, null]",
+        "[1226452649123765204, 0, 0, 0, 0, null, null]",
+        "[1532589193354958622, -1038986176, 0, 0.051206756383, 395967808, null, null]",
+        "[2, 0, 0, 0, 0.050658196211, null, null]",
+        "[3, 0, 0, 0, 281793824, null, null]"
+       ],
+       "replica": [
+        "[0, 0, 0, 0, 0, null, null]",
+        "[1778234599079790658, 0, 0, 0, 0.545011997223, null, 672802017]",
+        "[2, 0, 0, 0, 0.050658196211, null, null]",
+        "[2205846895940375072, 0, 0, 0, 0, null, null]",
+        "[231799375669275507, 0, 0, 0, 0, null, null]"
+       ]
+      },
+      "n3": {
+       "leader": [
+        "[0, 0, 0, 0, 0, null, null]",
+        "[1226452649123765204, 0, 0, 0, 0, null, null]",
+        "[1532589193354958622, -1038986176, 0, 0.051206756383, 395967808, null, null]",
+        "[2, 0, 0, 0, 0.050658196211, null, null]",
+        "[3, 0, 0, 0, 281793824, null, null]"
+       ],
+       "replica": [
+        "[0, 0, 0, 0, 0, null, null]",
+        "[1455831702326352086, 0, 0, 0, 0, 0.925231733569, null]",
+        "[1753669415716146642, 0, 0, 0, 0, null, null]",
+        "[2, 0, 0, 0, 0.050658196211, null, null]",
+        "[2338622697038043760, 0, 0, 0, 0, null, null]"
+       ]
+      }
+     },
+     "rt0_node": {
+      "n2": {
+       "leader": [
+        "[1, \"\\u0000\\u0000\\u0000\\u000b\\u007f\\ufffd\\ufffd\\ufffd\\ufffd\\ufffd\\ufffd\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0007t\\ufffd;\\ufffd=\\ufffd\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000?\\u000b\\ufffd\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0002\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000=O~\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0003\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000M\\ufffd^\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0004\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0011\\u0005</\\ufffd\\ufffd\\ufffd\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\b\\ufffd\\ufffd\\u0005\\ufffd@\\u0018\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u00004\\ufffd\\ufffd\\ufffd\\u0019\\u0012Vs\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0015D\\ufffd\\ufffdX\\ufffdW\\u001e\\ufffdw\\ufffd\\ufffd\\u0000\\u0000\\u0000\\u0000=Q\\ufffd-M\\ufffd\\ufffd\\ufffd\\u0007\\\"$\\ufffd\\ufffdJ\\ufffd\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\"]"
+       ],
+       "replica": [
+        "[1, \"\\u0000\\u0000\\u0000\\u000b\\u007f\\ufffd\\ufffd\\ufffd\\ufffd\\ufffd\\ufffd\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0018\\ufffd\\ufffd\\ufffdEu\\ufffdB\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000?\\u000b\\ufffd\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0002\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000=O~\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0003\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000M\\ufffd^\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0004\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u00037\\ufffdM\\ufffd\\ufffd\\ufffds\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u001e\\ufffd\\ufffd\\u0010\\ufffdl\\ufffd \\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u00004O\\ufffd\\u0004P\\ufffdHv\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000<\\ufffd\\ufffd\\ufffd\\ufffd\\ufffd\\u0013\\ufffd\\ufffdw\\ufffd\\ufffd\\u0000\\u0000\\u0000\\u0000=Q\\ufffd-M\\ufffd\\ufffd\\ufffd!j\\ufffdc>\\ufffd\\ufffd\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\"]"
+       ]
+      },
+      "n3": {
+       "leader": [
+        "[1, \"\\u0000\\u0000\\u0000\\u000b\\u007f\\ufffd\\ufffd\\ufffd\\ufffd\\ufffd\\ufffd\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0007t\\ufffd;\\ufffd=\\ufffd\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000?\\u000b\\ufffd\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0002\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000=O~\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0003\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000M\\ufffd^\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0004\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0011\\u0005</\\ufffd\\ufffd\\ufffd\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\b\\ufffd\\ufffd\\u0005\\ufffd@\\u0018\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u00004\\ufffd\\ufffd\\ufffd\\u0019\\u0012Vs\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0015D\\ufffd\\ufffdX\\ufffdW\\u001e\\ufffdw\\ufffd\\ufffd\\u0000\\u0000\\u0000\\u0000=Q\\ufffd-M\\ufffd\\ufffd\\ufffd\\u0007\\\"$\\ufffd\\ufffdJ\\ufffd\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\"]"
+       ],
+       "replica": [
+        "[1, \"\\u0000\\u0000\\u0000\\u000b\\u007f\\ufffd\\ufffd\\ufffd\\ufffd\\ufffd\\ufffd\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0003\\ufffd\\ufffd\\ufffd\\u001c\\u0014.\\u0013\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000?\\u000b\\ufffd\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0002\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000=O~\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0003\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000M\\ufffd^\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0004\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000 tt\\ufffd\\u041eZp\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0018VI\\n\\ufffd:M\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0003\\ufffd\\ufffd\\u0015\\ufffd3\\u0005k\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000*9\\ufffd\\ufffd\\ufffd\\ufffd\\ufffds\\ufffdw\\ufffd\\ufffd\\u0000\\u0000\\u0000\\u0000=Q\\ufffd-M\\ufffd\\ufffd\\ufffd\\u00144'8M\\ufffd\\u0018\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\"]"
+       ]
+      }
+     },
+     "rt0_rowid": {
+      "n2": {
+       "leader": [
+        "[0, 1, null, null]",
+        "[1226452649123765204, 1, null, null]",
+        "[1532589193354958622, 1, null, null]",
+        "[2, 1, null, null]",
+        "[3, 1, null, null]"
+       ],
+       "replica": [
+        "[0, 1, null, null]",
+        "[1778234599079790658, 1, null, 672802017]",
+        "[2, 1, null, null]",
+        "[2205846895940375072, 1, null, null]",
+        "[231799375669275507, 1, null, null]"
+       ]
+      },
+      "n3": {
+       "leader": [
+        "[0, 1, null, null]",
+        "[1226452649123765204, 1, null, null]",
+        "[1532589193354958622, 1, null, null]",
+        "[2, 1, null, null]",
+        "[3, 1, null, null]"
+       ],
+       "replica": [
+        "[0, 1, null, null]",
+        "[1455831702326352086, 1, 0.925231733569, null]",
+        "[1753669415716146642, 1, null, null]",
+        "[2, 1, null, null]",
+        "[2338622697038043760, 1, null, null]"
+       ]
+      }
+     }
+    }
+   },
+   "reasons": [
+    "localtime_modifier"
+   ],
+   "stmts": [
+    "DELETE FROM sqlite_stat1 WHERE CASE '0.040742490964789435'  WHEN '783002176' THEN '-1485983646' WHEN -2.89764123E8 THEN NULL WHEN '' THEN NULL WHEN 0.6370630617865356 THEN '1368948351' WHEN NULL THEN 0.4373941368404233 END COLLATE NOCASE",
+    "DELETE FROM sqlite_stat1",
+    "INSERT OR IGNORE INTO sqlite_stat1 VALUES('t1', 'null', ' sz=672802017 unordered')",
+    "INSERT OR IGNORE INTO sqlite_stat1 VALUES('rt0', 'null', ' sz=528823389 unordered')",
+    "INSERT OR IGNORE INTO sqlite_stat1 VALUES('rt0', 'rt0', ' sz=2072216533 unordered noskipscan')",
+    "DELETE FROM sqlite_stat1",
+    "DELETE FROM sqlite_stat1 WHERE CAST(((0.8209175307348539)<=(x'')) AS TEXT)",
+    "DELETE FROM sqlite_stat1 WHERE ((CASE WHEN -641626460 THEN 0.8459138732442415 ELSE 0Xffffffffa941b671 END)-(((-638218872)/('1889358945'))))",
+    "DELETE FROM sqlite_stat1 WHERE JULIANDAY(x'', -1592941912, 5.78606413E8) COLLATE RTRIM",
+    "DELETE FROM sqlite_stat1 WHERE json_type(CAST('0.24398787837229663' AS TEXT))",
+    "DELETE FROM sqlite_stat1 WHERE ('' IN ())",
+    "DELETE FROM sqlite_stat1",
+    "DELETE FROM sqlite_stat1",
+    "INSERT OR IGNORE INTO sqlite_stat1 VALUES('rt0', 'null', ' sz=1744890171 unordered noskipscan')",
+    "INSERT OR IGNORE INTO sqlite_stat1 VALUES('rt0', 't1', '1599660411 sz=-1054077553 unordered')",
+    "INSERT OR IGNORE INTO sqlite_stat1 VALUES('rt0', 't1', '-1357199317 sz=355116473 unordered noskipscan')",
+    "INSERT OR IGNORE INTO sqlite_stat1 VALUES('t1', 'rt0', '312338986')",
+    "DELETE FROM sqlite_stat1",
+    "INSERT OR IGNORE INTO sqlite_stat1 VALUES('t1', 'null', '-8172041 sz=-143140517 unordered')",
+    "INSERT OR IGNORE INTO sqlite_stat1 VALUES('rt0', 'rt0', '-606160372 unordered noskipscan')",
+    "DELETE FROM sqlite_stat1",
+    "DELETE FROM sqlite_stat1 WHERE (NOT (0.12555733155590443))",
+    "INSERT OR IGNORE INTO sqlite_stat1 VALUES('rt0', 'null', '-433106091 0 sz=1994744911 noskipscan')",
+    "DELETE FROM sqlite_stat1",
+    "INSERT OR IGNORE INTO sqlite_stat1 VALUES('rt0', 'null', ' sz=1685271182 unordered noskipscan')",
+    "INSERT OR IGNORE INTO sqlite_stat1 VALUES('t1', 'null', ' sz=-683019691')",
+    "DELETE FROM sqlite_stat1",
+    "DELETE FROM sqlite_stat1 WHERE CASE WHEN ((-22374453)LIKE(x'')) THEN ((0.8754070326296851)LIKE(NULL)) ELSE TRIM(DISTINCT '-2060584090') END",
+    "DELETE FROM sqlite_stat1",
+    "INSERT OR IGNORE INTO sqlite_stat1 VALUES('t1', 't1', ' sz=-600594773 unordered noskipscan')",
+    "DELETE FROM sqlite_stat1",
+    "INSERT OR IGNORE INTO sqlite_stat1 VALUES('t1', 'null', ' noskipscan')",
+    "INSERT OR IGNORE INTO sqlite_stat1 VALUES('rt0', 'null', '')",
+    "DELETE FROM sqlite_stat1 WHERE (((NULL IN ())) ISNULL)",
+    "INSERT OR ABORT INTO rt0(c0, c4, c3, c1, c5, c2) VALUES ('268301350', -1.604951599E9, 1.950605688E9, 0.6076543848039015, 'lY', '1614425644'), ('?\u18c0m6Qut', '1799036122', 0.17121503659956494, x'', 0X2c876d8a, 0.4015360424073019), (0.13099149974257707, '1090838945', 0.10567708221761318, '\t', x'ef90', x'f680')",
+    "INSERT OR ABORT INTO rt0(c1, c5, c0, c2, c6, c3) VALUES ('', 0.9513303018326368, x'e136', 'ZT', '-658858935', NULL)",
+    "INSERT OR IGNORE INTO rt0(c1) VALUES ('1178300546')",
+    "UPDATE OR REPLACE rt0 SET c5=NULL WHERE (((~ (rt0.c5)))IS(((rt0.c6)GLOB(rt0.c3))))",
+    "REINDEX",
+    "REINDEX",
+    "INSERT OR FAIL INTO t1(c0) VALUES (-1351449710), (x'6fd1'), ('1445665106')",
+    "INSERT OR IGNORE INTO rt0(c3, c2, c4, c6, c1, c5) VALUES (0.05120675681350095, NULL, '395967782', NULL, '-1038986175', NULL)",
+    "INSERT OR FAIL INTO rt0(c5, c6, c3) VALUES (0.9252317335688525, NULL, x''), (731966711, 196389835, '1283800102'), (0.8986432497355034, NULL, NULL)",
+    "INSERT OR IGNORE INTO t1(c0) VALUES (x'')",
+    "INSERT OR ROLLBACK INTO rt0 VALUES (x'', x'', '869126977', NULL, NULL, x'', '-668459093'), (-1193731182, '%H', 'xd', '', 'G,\u10a1o7F{', 0.9031692236753263, '2015014898'), (x'', '835915818', 1.535459726E9, 'Y/)q''9tF', '295241337', '0.9180930498324281', NULL)",
+    "INSERT OR FAIL INTO rt0 VALUES (NULL, NULL, 0.0, '7qth', x'5c2ef121', x'', x'214654cc'), (x'', NULL, NULL, NULL, x'', NULL, 2.118602772E9), (x'08cb', x'', 0.5458843524198929, -1e500, 0X7355bf7e, NULL, x'e398')",
+    "INSERT OR IGNORE INTO t1(c0) VALUES (0.32827359293075686)",
+    "PRAGMA ignore_check_constraints = true",
+    "REINDEX  rt0",
+    "PRAGMA main.wal_autocheckpoint"
+   ],
+   "count": 4
+  },
+  {
+   "t": 1393.72,
+   "oracle": "divergence",
+   "signature": "rt0,rt0_node,rt0_rowid|UNEXPLAINED",
+   "diff": {
+    "converged": true,
+    "digests": {
+     "n1": "87568f107fba43ab",
+     "n2": "6c491add6cff8e8f",
+     "n3": "b62d34f52f8ec707"
+    },
+    "leader": "n1",
+    "tables": {
+     "rt0": {
+      "n2": {
+       "leader": [
+        "[0, 0, 0, 0, 0, null, \"-1345664338\"]",
+        "[2511084971568810405, 0, 0, 0, 0, null, \"-1345664338\"]",
+        "[2514710042567205253, 0, 0, 0, 533363064, 0.053822147621, \"-1345664338\"]",
+        "[2608420539847641767, 0, 0, 0, 0, \"1049443278\", \"-1345664338\"]",
+        "[2666607150803180084, 0, 0, 0, 0, null, \"-1345664338\"]"
+       ],
+       "replica": [
+        "[0, 0, 0, 0, 0, null, \"-1345664338\"]",
+        "[1383855156249613501, 0, 0, 0, 0, null, \"-1345664338\"]",
+        "[2209427555494840737, 0, 0, 0, 0, null, \"-1345664338\"]",
+        "[2939359378554172921, 0, 0, 0, 0, -1787688434, \"-1345664338\"]",
+        "[3, 0, 0, 0, 0, null, \"-1345664338\"]"
+       ]
+      },
+      "n3": {
+       "leader": [
+        "[0, 0, 0, 0, 0, null, \"-1345664338\"]",
+        "[2511084971568810405, 0, 0, 0, 0, null, \"-1345664338\"]",
+        "[2514710042567205253, 0, 0, 0, 533363064, 0.053822147621, \"-1345664338\"]",
+        "[2608420539847641767, 0, 0, 0, 0, \"1049443278\", \"-1345664338\"]",
+        "[2666607150803180084, 0, 0, 0, 0, null, \"-1345664338\"]"
+       ],
+       "replica": [
+        "[0, 0, 0, 0, 0, null, \"-1345664338\"]",
+        "[1168743326220933932, 0, 0, 0, 0, null, \"-1345664338\"]",
+        "[2474091875007898155, 0, 0, 0, 0, null, \"-1345664338\"]",
+        "[3, 0, 0, 0, 0, null, \"-1345664338\"]",
+        "[3047995496588722685, 0, 0, 0, 0, \"1049443278\", \"-1345664338\"]"
+       ]
+      }
+     },
+     "rt0_node": {
+      "n2": {
+       "leader": [
+        "[1, \"\\u0000\\u0000\\u0000\\n\\u007f\\ufffd\\ufffd\\ufffd\\ufffd\\ufffd\\ufffd\\ufffd\\ufffduy\\u05aeuy\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0003\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000%\\u0001\\ufffd\\u0013K#\\ufffd4\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\\"\\ufffd*z3.I\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000cL\\ufffd\\u001aB7t\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000$2\\ufffd\\ufffd6s\\ufffd\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000-\\ufffd\\ufffd\\ufffd\\u001fh\\r\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\\"\\ufffd\\u000bu\\ufffdSa\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u001f\\ufffdyx,\\ufffd\\u0002\\ufffd\\ufffdx\\ufffdt\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\"]"
+       ],
+       "replica": [
+        "[1, \"\\u0000\\u0000\\u0000\\n\\u007f\\ufffd\\ufffd\\ufffd\\ufffd\\ufffd\\ufffd\\ufffd\\ufffduy\\u05aeuy\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0003\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u001e\\ufffdv\\ufffd\\ufffd:\\u0261\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u00134p\\ufffd\\ufffd\\ufffd\\u053d\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000(\\u02b3\\ufffd\\t\\ufffd5\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u00007\\u001d\\u001d\\ufffdD\\ufffd\\u025d\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000-\\ufffd&;\\ufffd7\\ufffd>\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000.\\ufffd\\u05ab\\ufffd\\b\\ufffd\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u001f\\ufffdyx?\\ufffd\\u001e\\ufffd,5\\ufffd\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\"]"
+       ]
+      },
+      "n3": {
+       "leader": [
+        "[1, \"\\u0000\\u0000\\u0000\\n\\u007f\\ufffd\\ufffd\\ufffd\\ufffd\\ufffd\\ufffd\\ufffd\\ufffduy\\u05aeuy\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0003\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000%\\u0001\\ufffd\\u0013K#\\ufffd4\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\\"\\ufffd*z3.I\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000cL\\ufffd\\u001aB7t\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000$2\\ufffd\\ufffd6s\\ufffd\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000-\\ufffd\\ufffd\\ufffd\\u001fh\\r\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\\"\\ufffd\\u000bu\\ufffdSa\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u001f\\ufffdyx,\\ufffd\\u0002\\ufffd\\ufffdx\\ufffdt\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\"]"
+       ],
+       "replica": [
+        "[1, \"\\u0000\\u0000\\u0000\\n\\u007f\\ufffd\\ufffd\\ufffd\\ufffd\\ufffd\\ufffd\\ufffd\\ufffduy\\u05aeuy\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0003\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u001085\\ufffd\\ufffd\\u0001\\ufffd,\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\\"U\\ufffds\\ufffd\\ufffd\\ufffd+\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\f\\ufffd\\ufffd\\r\\ufffd\\ufffd2\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000*L\\ufffd\\ufffdS)A\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u00000\\ufffd^\\u001c\\ufffdKK%\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u00008Df\\ufffd{\\ufffd=\\ufffd\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u001f\\ufffdyx</;\\u00c7\\ufffdy\\u001e\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\"]"
+       ]
+      }
+     },
+     "rt0_rowid": {
+      "n2": {
+       "leader": [
+        "[0, 1, null, \"-1345664338\"]",
+        "[2511084971568810405, 1, null, \"-1345664338\"]",
+        "[2514710042567205253, 1, 0.053822147621, \"-1345664338\"]",
+        "[2608420539847641767, 1, \"1049443278\", \"-1345664338\"]",
+        "[2666607150803180084, 1, null, \"-1345664338\"]"
+       ],
+       "replica": [
+        "[0, 1, null, \"-1345664338\"]",
+        "[1383855156249613501, 1, null, \"-1345664338\"]",
+        "[2209427555494840737, 1, null, \"-1345664338\"]",
+        "[2939359378554172921, 1, -1787688434, \"-1345664338\"]",
+        "[3, 1, null, \"-1345664338\"]"
+       ]
+      },
+      "n3": {
+       "leader": [
+        "[0, 1, null, \"-1345664338\"]",
+        "[2511084971568810405, 1, null, \"-1345664338\"]",
+        "[2514710042567205253, 1, 0.053822147621, \"-1345664338\"]",
+        "[2608420539847641767, 1, \"1049443278\", \"-1345664338\"]",
+        "[2666607150803180084, 1, null, \"-1345664338\"]"
+       ],
+       "replica": [
+        "[0, 1, null, \"-1345664338\"]",
+        "[1168743326220933932, 1, null, \"-1345664338\"]",
+        "[2474091875007898155, 1, null, \"-1345664338\"]",
+        "[3, 1, null, \"-1345664338\"]",
+        "[3047995496588722685, 1, \"1049443278\", \"-1345664338\"]"
+       ]
+      }
+     }
+    }
+   },
+   "reasons": [],
+   "stmts": [
+    "UPDATE t1 SET (c0)=(NULL) WHERE ((((((((((((t1.c0)OR(t1.c0)))AND(t1.c0)))OR((t1.c0 IN ()))))AND(((((t1.c0)OR(t1.c0)))AND(t1.c0)))))AND(t1.c0)))AND(((t1.c0) IS TRUE)))",
+    "INSERT OR IGNORE INTO rt0(c6, c3, c1, c4, c0, c5, c2) VALUES ('-1375467719', 0.6813562242089729, x'', x'', NULL, 0.008190011216449689, 't7\uc442DI5StU')",
+    "REINDEX",
+    "UPDATE OR IGNORE t1 SET c0=0.26857875650633356",
+    "UPDATE OR ABORT rt0 SET (c5, c5)=(0.6813562242089729, NULL)",
+    "INSERT OR ABORT INTO rt0(c5, c2) VALUES (NULL, NULL)",
+    "REINDEX",
+    "REINDEX  rt0",
+    "UPDATE rt0 SET c2=-1368032810 WHERE ((CASE WHEN rt0.c3 THEN x'' ELSE rt0.c3 END)-(((((rt0.c6)AND(rt0.c4)))OR(rt0.c4))))",
+    "UPDATE OR IGNORE rt0 SET c2=x'e6f2', c2=0x3e8d3bce WHERE CAST(((x'')>(rt0.c4)) AS TEXT)",
+    "INSERT OR ROLLBACK INTO rt0(c3) VALUES (NULL)",
+    "UPDATE OR IGNORE rt0 SET c4=NULL",
+    "INSERT OR FAIL INTO t1 VALUES (NULL)",
+    "REINDEX RTRIM",
+    "CREATE UNIQUE INDEX i81 ON t1((+ (((c0) NOT BETWEEN (c0) AND (NULL)))) COLLATE BINARY ASC) WHERE c0 COLLATE BINARY COLLATE BINARY",
+    "REINDEX NOCASE",
+    "INSERT OR REPLACE INTO rt0(c0, c6, c2, c1) VALUES ('9223372036854775807', x'78b6', '-1368032810', '-1368032810')",
+    "UPDATE OR IGNORE rt0 SET c3='(pW', c6=NULL, c4=x'' WHERE (rt0.c6 IN (rt0.c1, (((rt0.c1)) NOT BETWEEN ((rt0.c1)) AND ((rt0.c4)))))",
+    "INSERT OR REPLACE INTO rt0(c0, c3, c1, c2, c4) VALUES ((((((NULL)) BETWEEN ((0.359570252026135)) AND ((x''))))GLOB((('\t[kWu')<<('ad')))), 0.09282588879062537, '', '-1076575166', x'8df2'), (NULL, x'b384', NULL, 1049443278, '1032446862'), (533363064, 0.9623167849017416, NULL, 0.008190011216449689, x''), (x'', 0.4284657653823327, NULL, x'', x''), (0.008190011216449689, x'', NULL, 0.17259052737594305, 0.1480077215116068)",
+    "INSERT OR REPLACE INTO rt0(c1, c6, c5) VALUES (x'', NULL, '1049443278')",
+    "INSERT OR FAIL INTO rt0(c0, c1, c5, c3, c6, c4, c2) VALUES (x'', 0Xffffffffc6cb29ea, 1.032446862E9, x'5502', x'', '-840664259', '0.9623167849017416')",
+    "INSERT OR IGNORE INTO t1(c0) VALUES (NULL)",
+    "UPDATE OR ABORT t1 SET c0=NULL, c0=0xffffffffa3d3401d",
+    "UPDATE OR IGNORE rt0 SET c0=NULL, c2=0.6840113954578311 WHERE CASE rt0.c4  WHEN ((rt0.c1)IS NOT(rt0.c2)) THEN (((rt0.c5)) BETWEEN ((rt0.c1)) AND ((rt0.c5))) ELSE ((rt0.c3) IS FALSE) END",
+    "UPDATE rt0 SET c2=NULL WHERE CASE ((rt0.c4)<=(rt0.c2))  WHEN CAST(rt0.c0 AS TEXT) THEN CASE WHEN rt0.c0 THEN rt0.c3 ELSE rt0.c4 END ELSE ((rt0.c5)<=(rt0.c4)) END",
+    "UPDATE t1 SET (c0)=(0x4c616de2) WHERE ((CASE t1.c0  WHEN t1.c0 THEN '15833612' END) BETWEEN ((((t1.c0)) BETWEEN ((t1.c0)) AND ((t1.c0)))) AND ((~ (t1.c0))))",
+    "INSERT OR IGNORE INTO rt0(c2, c0) VALUES (NULL, x'93ce8612')",
+    "INSERT OR IGNORE INTO rt0(c4, c2, c0, c3, c6, c5, c1) VALUES ('-517152219', 0.359570252026135, x'fb51', x'', 141891356, '>*^Z\u2dff?3h3', x'')",
+    "UPDATE OR FAIL t1 SET c0='1281453538'",
+    "UPDATE OR IGNORE t1 SET (c0)=(0.35122541157414555)",
+    "INSERT OR ROLLBACK INTO rt0(c0, c3, c1, c2, c5) VALUES (x'', -1e500, 0xffffffffa3d3401d, NULL, NULL)",
+    "INSERT OR IGNORE INTO rt0(c6, c4, c5) VALUES (x'', 'K9', -1787688434), (NULL, '', 0.07810728189538085), (x'111a', '533363064', 0.053822147621408134)",
+    "INSERT OR IGNORE INTO rt0(c2, c3, c1, c6, c0, c4, c5) VALUES (NULL, '-292606465', x'', '', 0.605885661314759, x'', 'ad')",
+    "UPDATE OR IGNORE t1 SET c0=x'36e1' WHERE IFNULL(DISTINCT t1.c0, ((t1.c0)>=(NULL)))",
+    "INSERT OR ABORT INTO rt0 VALUES (x'382d', 0.18288250024326258, x'', x'', '', NULL, x''), (1.41891356E8, 0.582528868892777, NULL, 0.576885673799778, x'c0f1', NULL, x''), (0.14780250038823417, x'', x'', 0xffffffffe4b5646b, 'tF', '-1375467719', -4.57874325E8), ('-9223372036854775808', '-523288142', '-1375467719', NULL, x'1296', x'325f', x''), (1.049443278E9, '-1076575166', NULL, NULL, 0.4473131931230254, 0.8349633641756012, '0.35122541157414555')",
+    "INSERT OR IGNORE INTO rt0(c6, c5, c3, c4, c2) VALUES ('E\\r', x'07f5', '-1', 'TRUE', 1.41891356E8)",
+    "UPDATE OR REPLACE rt0 SET c6='-1450705755' WHERE '-517152219'",
+    "REINDEX",
+    "UPDATE rt0 SET (c1)=(x'fcb3948b')",
+    "UPDATE OR IGNORE t1 SET c0=NULL, c0=-4.57874325E8 WHERE CAST(((t1.c0) BETWEEN (t1.c0) AND (t1.c0)) AS TEXT)",
+    "CREATE UNIQUE INDEX IF NOT EXISTS i34 ON t1(NULL COLLATE RTRIM) WHERE (('')<=(((c0)IS(c0))))",
+    "VACUUM",
+    "ANALYZE",
+    "UPDATE OR IGNORE rt0 SET (c6, c1, c3)=('-1345664338', x'', 0.29365322287022955)",
+    "UPDATE OR IGNORE rt0 SET c2=NULL WHERE (((rt0.c0) IS TRUE) IN (((rt0.c5)>=(rt0.c2))))",
+    "UPDATE OR IGNORE t1 SET (c0, c0)=(0.4285572021324202, x'9183')",
+    "REINDEX",
+    "REINDEX",
+    "UPDATE OR IGNORE t1 SET (c0)=(x'')",
+    "UPDATE OR FAIL t1 SET (c0, c0)=(x'', NULL)"
+   ],
+   "count": 2
+  }
+ ],
+ "databases": 1138
+}

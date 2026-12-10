@@ -1,0 +1,1531 @@
+{
+ "name": "rqfuzz-plain",
+ "elapsed_s": 5628.7,
+ "coverage_pct": 32.514,
+ "covered_statements": 5888,
+ "total_statements": 18109,
+ "coverage_history": [
+  [
+   1.27,
+   2291,
+   12.651
+  ],
+  [
+   4.5,
+   5075,
+   28.025
+  ],
+  [
+   7.48,
+   5437,
+   30.024
+  ],
+  [
+   10.53,
+   5466,
+   30.184
+  ],
+  [
+   13.57,
+   5668,
+   31.299
+  ],
+  [
+   16.62,
+   5730,
+   31.642
+  ],
+  [
+   19.73,
+   5731,
+   31.647
+  ],
+  [
+   22.71,
+   5737,
+   31.68
+  ],
+  [
+   25.86,
+   5753,
+   31.769
+  ],
+  [
+   29.06,
+   5756,
+   31.785
+  ],
+  [
+   32.08,
+   5842,
+   32.26
+  ],
+  [
+   35.2,
+   5842,
+   32.26
+  ],
+  [
+   38.26,
+   5849,
+   32.299
+  ],
+  [
+   41.37,
+   5855,
+   32.332
+  ],
+  [
+   44.5,
+   5855,
+   32.332
+  ],
+  [
+   47.59,
+   5862,
+   32.371
+  ],
+  [
+   50.74,
+   5869,
+   32.409
+  ],
+  [
+   53.85,
+   5869,
+   32.409
+  ],
+  [
+   56.95,
+   5870,
+   32.415
+  ],
+  [
+   60.0,
+   5870,
+   32.415
+  ],
+  [
+   63.03,
+   5870,
+   32.415
+  ],
+  [
+   66.14,
+   5870,
+   32.415
+  ],
+  [
+   69.24,
+   5872,
+   32.426
+  ],
+  [
+   72.37,
+   5872,
+   32.426
+  ],
+  [
+   75.49,
+   5877,
+   32.453
+  ],
+  [
+   78.64,
+   5883,
+   32.487
+  ],
+  [
+   81.83,
+   5883,
+   32.487
+  ],
+  [
+   84.88,
+   5886,
+   32.503
+  ],
+  [
+   87.91,
+   5886,
+   32.503
+  ],
+  [
+   91.1,
+   5886,
+   32.503
+  ],
+  [
+   94.08,
+   5888,
+   32.514
+  ],
+  [
+   97.11,
+   5888,
+   32.514
+  ],
+  [
+   100.24,
+   5888,
+   32.514
+  ],
+  [
+   103.21,
+   5888,
+   32.514
+  ],
+  [
+   106.26,
+   5888,
+   32.514
+  ],
+  [
+   109.31,
+   5888,
+   32.514
+  ],
+  [
+   112.32,
+   5888,
+   32.514
+  ],
+  [
+   115.43,
+   5888,
+   32.514
+  ],
+  [
+   118.43,
+   5888,
+   32.514
+  ],
+  [
+   121.53,
+   5888,
+   32.514
+  ],
+  [
+   124.52,
+   5888,
+   32.514
+  ],
+  [
+   127.55,
+   5888,
+   32.514
+  ],
+  [
+   130.67,
+   5888,
+   32.514
+  ],
+  [
+   133.85,
+   5888,
+   32.514
+  ],
+  [
+   136.93,
+   5888,
+   32.514
+  ],
+  [
+   140.06,
+   5888,
+   32.514
+  ],
+  [
+   143.17,
+   5888,
+   32.514
+  ],
+  [
+   146.24,
+   5888,
+   32.514
+  ],
+  [
+   149.37,
+   5888,
+   32.514
+  ],
+  [
+   5628.02,
+   5888,
+   32.514
+  ],
+  [
+   5628.12,
+   5888,
+   32.514
+  ]
+ ],
+ "coverage_by_package": {
+  "github.com/rqlite/rqlite/v10/auth": [
+   2,
+   70
+  ],
+  "github.com/rqlite/rqlite/v10/auto": [
+   0,
+   23
+  ],
+  "github.com/rqlite/rqlite/v10/auto/aws": [
+   0,
+   72
+  ],
+  "github.com/rqlite/rqlite/v10/auto/backup": [
+   10,
+   117
+  ],
+  "github.com/rqlite/rqlite/v10/auto/file": [
+   0,
+   86
+  ],
+  "github.com/rqlite/rqlite/v10/auto/gcp": [
+   0,
+   195
+  ],
+  "github.com/rqlite/rqlite/v10/auto/gcp/jws": [
+   0,
+   70
+  ],
+  "github.com/rqlite/rqlite/v10/auto/restore": [
+   6,
+   110
+  ],
+  "github.com/rqlite/rqlite/v10/cdc": [
+   16,
+   512
+  ],
+  "github.com/rqlite/rqlite/v10/cdc/json": [
+   0,
+   45
+  ],
+  "github.com/rqlite/rqlite/v10/cdc/regexp": [
+   0,
+   28
+  ],
+  "github.com/rqlite/rqlite/v10/cluster": [
+   242,
+   817
+  ],
+  "github.com/rqlite/rqlite/v10/cluster/disco": [
+   0,
+   51
+  ],
+  "github.com/rqlite/rqlite/v10/cluster/proto": [
+   55,
+   431
+  ],
+  "github.com/rqlite/rqlite/v10/cmd/rqlited": [
+   350,
+   712
+  ],
+  "github.com/rqlite/rqlite/v10/command": [
+   45,
+   156
+  ],
+  "github.com/rqlite/rqlite/v10/command/chunking": [
+   5,
+   94
+  ],
+  "github.com/rqlite/rqlite/v10/command/encoding": [
+   61,
+   162
+  ],
+  "github.com/rqlite/rqlite/v10/command/proto": [
+   127,
+   796
+  ],
+  "github.com/rqlite/rqlite/v10/command/sql": [
+   83,
+   145
+  ],
+  "github.com/rqlite/rqlite/v10/db": [
+   702,
+   1627
+  ],
+  "github.com/rqlite/rqlite/v10/db/extensions": [
+   24,
+   69
+  ],
+  "github.com/rqlite/rqlite/v10/db/humanize": [
+   11,
+   35
+  ],
+  "github.com/rqlite/rqlite/v10/db/querylog": [
+   0,
+   60
+  ],
+  "github.com/rqlite/rqlite/v10/db/wal": [
+   155,
+   260
+  ],
+  "github.com/rqlite/rqlite/v10/http": [
+   442,
+   1349
+  ],
+  "github.com/rqlite/rqlite/v10/http/url": [
+   0,
+   20
+  ],
+  "github.com/rqlite/rqlite/v10/internal/fsutil": [
+   62,
+   162
+  ],
+  "github.com/rqlite/rqlite/v10/internal/progress": [
+   19,
+   33
+  ],
+  "github.com/rqlite/rqlite/v10/internal/random": [
+   1,
+   27
+  ],
+  "github.com/rqlite/rqlite/v10/internal/rarchive": [
+   0,
+   147
+  ],
+  "github.com/rqlite/rqlite/v10/internal/rarchive/flate": [
+   0,
+   16
+  ],
+  "github.com/rqlite/rqlite/v10/internal/rarchive/zstd": [
+   0,
+   48
+  ],
+  "github.com/rqlite/rqlite/v10/internal/rsum": [
+   15,
+   76
+  ],
+  "github.com/rqlite/rqlite/v10/internal/rsync": [
+   103,
+   229
+  ],
+  "github.com/rqlite/rqlite/v10/internal/rtls": [
+   0,
+   162
+  ],
+  "github.com/rqlite/rqlite/v10/otlp": [
+   0,
+   92
+  ],
+  "github.com/rqlite/rqlite/v10/proxy": [
+   27,
+   145
+  ],
+  "github.com/rqlite/rqlite/v10/queue": [
+   19,
+   71
+  ],
+  "github.com/rqlite/rqlite/v10/snapshot": [
+   553,
+   1403
+  ],
+  "github.com/rqlite/rqlite/v10/snapshot/plan": [
+   64,
+   201
+  ],
+  "github.com/rqlite/rqlite/v10/snapshot/proto": [
+   27,
+   93
+  ],
+  "github.com/rqlite/rqlite/v10/snapshot/sidecar": [
+   19,
+   39
+  ],
+  "github.com/rqlite/rqlite/v10/store": [
+   590,
+   1855
+  ],
+  "github.com/rqlite/rqlite/v10/store/log": [
+   9,
+   30
+  ],
+  "github.com/rqlite/rqlite/v10/store/throttler": [
+   13,
+   42
+  ],
+  "github.com/rqlite/rqlite/v10/tcp": [
+   81,
+   140
+  ],
+  "github.com/rqlite/rqlite/v10/tcp/pool": [
+   52,
+   87
+  ],
+  "github.com/rqlite/sql": [
+   1898,
+   4899
+  ]
+ },
+ "counters": {
+  "episodes": 880,
+  "episodes:masked": 787,
+  "requests": 10235,
+  "statements": 15030,
+  "stmts_compared": 13430,
+  "mutated_episodes": 292,
+  "episodes:raw": 93,
+  "conversion:boolean": 838,
+  "conversion:blob_as_text": 325,
+  "conversion:datetime": 1023
+ },
+ "unique_findings": 7,
+ "findings": [
+  {
+   "t": 5.04,
+   "oracle": "http5xx",
+   "signature": "json: error calling MarshalJSON for type *http.DBResults: json: unsupported value: +Inf\n",
+   "request": [
+    "DELETE FROM T1 RETURNING *"
+   ],
+   "flags": {},
+   "body": "json: error calling MarshalJSON for type *http.DBResults: json: unsupported value: +Inf\n",
+   "episode": {
+    "schema_seed": 184341978070994,
+    "body_seed": 70340957267059,
+    "mode": "masked",
+    "force_fault": null,
+    "weights": {
+     "nd": 0.0,
+     "digit_sep": 0.0,
+     "hex_lit": 0.025,
+     "weird_ident": 0.28772426539310225,
+     "comment": 0.1068786804080329,
+     "returning": 0.4853486562344467,
+     "upsert": 0.28021765711227486,
+     "window": 0.1944192564556093,
+     "agg": 0.45464527396918686,
+     "agg_orderby": 0.13960158721319196,
+     "filter": 0.1738447246163223,
+     "cte": 0.16776263755028184,
+     "compound": 0.10223034339390202,
+     "join": 0.5365195248002368,
+     "subquery": 0.06,
+     "json": 0.1732704356730463,
+     "rowvalue": 0.06742396949994804,
+     "distinct_from": 0.12,
+     "datetime_fn": 0.04,
+     "strict": 0.12774245084963437,
+     "without_rowid": 0.09868733720840668,
+     "generated": 0.13368287164293585,
+     "check": 0.10064760259184585,
+     "default": 0.5,
+     "fk": 0.06,
+     "index": 0.5611009754637116,
+     "view": 0.20060236831138137,
+     "trigger": 0.3379608733165562,
+     "alter": 0.10407751765140182,
+     "fts5": 0.02,
+     "ctas": 0.03,
+     "pragma": 0.025985791525637777,
+     "explain": 0.042078428701064235,
+     "vacuum": 0.01,
+     "params": 0.0,
+     "multi_stmt": 0.0,
+     "tx": 0.0,
+     "queue": 0.0,
+     "request_ep": 0.0,
+     "follower": 0.0,
+     "strong": 0.0,
+     "linearizable": 0.0,
+     "noparse": 0.0,
+     "assoc": 0.0,
+     "blob_array": 0.0,
+     "temp_tx": 0.0,
+     "raw": 0.0,
+     "fault": 0.0,
+     "backup": 0.0
+    }
+   },
+   "count": 1
+  },
+  {
+   "t": 15.73,
+   "oracle": "returning_lost",
+   "signature": "parse_err:_:_: expected comma or right paren, found _|agg_orderby,returning,limit_comma",
+   "sql": "INSERT OR FAIL INTO [t\"1] WITH RECURSIVE Cte16(x) AS (VALUES(-1) UNION ALL SELECT x + 1 FROM `cte16` WHERE x < 5), cte17(x0, x1) AS (SELECT [t\"1].c3, (267783 = \"v15\".\"vc0\") FROM v15 LEFT JOIN \"t\"\"1\" ON `t\"1`.C3 WHERE likelihood(\"t\"\"1\".rowid, 1.0)) SELECT ALL group_concat(v15.vc0, ',' ORDER BY v15.vc1 DESC), count(DISTINCT [v15].`vc0`) FILTER (WHERE unhex([vc0])) AS \"c18\" FROM \"v15\" WHERE v15.VC2 LIMIT 0, 4 RETURNING \"t\"\"1\".[c3] AS r19, [c2]",
+   "params": null,
+   "flags": {},
+   "rqlite": {
+    "last_insert_id": 2
+   },
+   "expected_rows": [
+    [
+     0,
+     null
+    ]
+   ],
+   "episode": {
+    "schema_seed": 100219072514149,
+    "body_seed": 280840078042283,
+    "mode": "masked",
+    "force_fault": null,
+    "weights": {
+     "nd": 0.0,
+     "digit_sep": 0.0,
+     "hex_lit": 0.025,
+     "weird_ident": 0.2534985136910353,
+     "comment": 0.09603773665187297,
+     "returning": 0.44085254197544155,
+     "upsert": 0.2970727633266908,
+     "window": 0.19840029757632757,
+     "agg": 0.41214706692653275,
+     "agg_orderby": 0.163366099962847,
+     "filter": 0.1781952929394708,
+     "cte": 0.1774346912951165,
+     "compound": 0.11085126323403442,
+     "join": 0.49662933740733156,
+     "subquery": 0.06,
+     "json": 0.16452058815582013,
+     "rowvalue": 0.07257142107666718,
+     "distinct_from": 0.11114087401644306,
+     "datetime_fn": 0.04,
+     "strict": 0.14334622602465474,
+     "without_rowid": 0.10706415160252261,
+     "generated": 0.14882587561684568,
+     "check": 0.11065565261501518,
+     "default": 0.44673863247286255,
+     "fk": 0.07003160620312106,
+     "index": 0.5838476568789025,
+     "view": 0.2222074686602151,
+     "trigger": 0.34817518506922335,
+     "alter": 0.11389544317035145,
+     "fts5": 0.02,
+     "ctas": 0.03,
+     "pragma": 0.029628792302174734,
+     "explain": 0.04725287839191178,
+     "vacuum": 0.01,
+     "params": 0.0,
+     "multi_stmt": 0.0,
+     "tx": 0.0,
+     "queue": 0.0,
+     "request_ep": 0.0,
+     "follower": 0.0,
+     "strong": 0.0,
+     "linearizable": 0.0,
+     "noparse": 0.0,
+     "assoc": 0.0,
+     "blob_array": 0.0,
+     "temp_tx": 0.0,
+     "raw": 0.0,
+     "fault": 0.0,
+     "backup": 0.0
+    }
+   },
+   "count": 2
+  },
+  {
+   "t": 22.34,
+   "oracle": "returning_lost",
+   "signature": "parse_err:_:_: expected comma or right paren, found _|agg_orderby,returning",
+   "sql": "INSERT OR FAIL INTO [t1] ([c5], c3, `c'4`, \"c2\") SELECT DISTINCT json_group_array(t1.`c5` ORDER BY t1.c2 DESC) AS `c14`, count(\"t1\".c2) AS c15, max(([c5] COLLATE BINARY)), count(*) AS C16 FROM t1 WHERE ((\"c'4\" > (T1.c2 BETWEEN -65.4322851405143 AND t1.C5)) IS NOT (3 IN ([t1].c5, format('%-3d.', 150514), [c3]))) HAVING group_concat(CAST([t1].C2 AS INT), '') = '\\' RETURNING (\"t1\".`c'4` = -5) AS \"r17\", 6",
+   "params": null,
+   "flags": {},
+   "rqlite": {
+    "last_insert_id": 2
+   },
+   "expected_rows": [],
+   "episode": {
+    "schema_seed": 46297710574544,
+    "body_seed": 266952173188468,
+    "mode": "masked",
+    "force_fault": null,
+    "weights": {
+     "nd": 0.0,
+     "digit_sep": 0.0,
+     "hex_lit": 0.025,
+     "weird_ident": 0.2421802004707368,
+     "comment": 0.09092445703258682,
+     "returning": 0.4186901790119188,
+     "upsert": 0.3039219242206247,
+     "window": 0.19293082548154275,
+     "agg": 0.386004017983848,
+     "agg_orderby": 0.1688987782274776,
+     "filter": 0.17621804807877972,
+     "cte": 0.172411265385658,
+     "compound": 0.11262914268617283,
+     "join": 0.46930020116063065,
+     "subquery": 0.06,
+     "json": 0.16276703311567312,
+     "rowvalue": 0.07483259342852572,
+     "distinct_from": 0.10477579140455329,
+     "datetime_fn": 0.04,
+     "strict": 0.15257601792468062,
+     "without_rowid": 0.11510518003835626,
+     "generated": 0.15179182083231585,
+     "check": 0.11121816084190837,
+     "default": 0.42922108056184277,
+     "fk": 0.07661343108192271,
+     "index": 0.5845747657218257,
+     "view": 0.23905857841236672,
+     "trigger": 0.35453799944810416,
+     "alter": 0.1254317005189611,
+     "fts5": 0.02,
+     "ctas": 0.03,
+     "pragma": 0.033093311603038765,
+     "explain": 0.04982179039176886,
+     "vacuum": 0.01,
+     "params": 0.0,
+     "multi_stmt": 0.0,
+     "tx": 0.0,
+     "queue": 0.0,
+     "request_ep": 0.0,
+     "follower": 0.0,
+     "strong": 0.0,
+     "linearizable": 0.0,
+     "noparse": 0.0,
+     "assoc": 0.0,
+     "blob_array": 0.0,
+     "temp_tx": 0.0,
+     "raw": 0.0,
+     "fault": 0.0,
+     "backup": 0.0
+    }
+   },
+   "count": 8
+  },
+  {
+   "t": 25.9,
+   "oracle": "returning_lost",
+   "signature": "parse_err:_:_: expected table name or left paren, found _|returning",
+   "sql": "INSERT OR ROLLBACK INTO T3 (\"c4\", c7) SELECT * FROM (WITH cte23(x0, x1) AS (SELECT DISTINCT ((`t1`._rowid_ IN ()) = last_value((t3.\"c4\" + t1.[c2])) OVER (PARTITION BY ('\ud83d\ude00' NOT LIKE [t3].`c6`), (`t1`.[c2] >> [t3].[c\"8]))), `t3`.c6 FROM t1, t3 WHERE CAST(NULL AS TEXT)) SELECT (rowid NOT NULL) AS `c24`, \"c7\" FROM t3 WHERE trim(CASE t3.\"\u00dcc5\" WHEN ([c\"8] % \"c7\") THEN ([t3].oid >> t3.\"c\"\"8\") WHEN rowid THEN [t3].`\u00dcc5` ELSE (T3._rowid_ % \"t3\".[c\"8]) END)) WHERE true ON CONFLICT DO UPDATE SET c4 = excluded.c4, c6 = NOT (sign(`excluded`.c7)), [c\"8] = (CAST(0 AS NUMERIC) NOT BETWEEN \"t3\".[c4] AND (excluded.c4 COLLATE NOCASE)), [\u00dcc5] = excluded.[\u00dcc5], [c7] = excluded.C7 RETURNING `\u00dcc5`, 7e0",
+   "params": null,
+   "flags": {},
+   "rqlite": {
+    "last_insert_id": 2
+   },
+   "expected_rows": [],
+   "episode": {
+    "schema_seed": 202535528912770,
+    "body_seed": 134159491399130,
+    "mode": "masked",
+    "force_fault": null,
+    "weights": {
+     "nd": 0.0,
+     "digit_sep": 0.0,
+     "hex_lit": 0.025,
+     "weird_ident": 0.2293169796926007,
+     "comment": 0.08837863597163964,
+     "returning": 0.4047679754040631,
+     "upsert": 0.3076229925685604,
+     "window": 0.19620754342911093,
+     "agg": 0.3705544883321209,
+     "agg_orderby": 0.17141251735066992,
+     "filter": 0.17847714986879717,
+     "cte": 0.17425117658510927,
+     "compound": 0.11465148239830414,
+     "join": 0.4564996256897122,
+     "subquery": 0.06,
+     "json": 0.15782607180186814,
+     "rowvalue": 0.07711259483959332,
+     "distinct_from": 0.10126796157813409,
+     "datetime_fn": 0.04,
+     "strict": 0.15526538508306256,
+     "without_rowid": 0.11770418707657558,
+     "generated": 0.14960632334741072,
+     "check": 0.11263505488188089,
+     "default": 0.41097061486995984,
+     "fk": 0.08271709425369582,
+     "index": 0.5529710244574734,
+     "view": 0.2575512393139006,
+     "trigger": 0.352703956630705,
+     "alter": 0.1256352209967803,
+     "fts5": 0.02,
+     "ctas": 0.03,
+     "pragma": 0.03695519410360425,
+     "explain": 0.05393338346717355,
+     "vacuum": 0.01,
+     "params": 0.0,
+     "multi_stmt": 0.0,
+     "tx": 0.0,
+     "queue": 0.0,
+     "request_ep": 0.0,
+     "follower": 0.0,
+     "strong": 0.0,
+     "linearizable": 0.0,
+     "noparse": 0.0,
+     "assoc": 0.0,
+     "blob_array": 0.0,
+     "temp_tx": 0.0,
+     "raw": 0.0,
+     "fault": 0.0,
+     "backup": 0.0
+    }
+   },
+   "count": 3
+  },
+  {
+   "t": 30.23,
+   "oracle": "result_mismatch",
+   "signature": "rows|read|not_rewritten|parse_ok|pragma",
+   "sql": "PRAGMA index_list(T1)",
+   "params": null,
+   "flags": {
+    "level": "weak"
+   },
+   "rqlite": [],
+   "reference": [
+    [
+     0,
+     "i3",
+     1,
+     "c",
+     0
+    ],
+    [
+     1,
+     "sqlite_autoindex_t1_1",
+     1,
+     "pk",
+     0
+    ]
+   ],
+   "episode": {
+    "schema_seed": 48731646365256,
+    "body_seed": 41334872373706,
+    "mode": "masked",
+    "force_fault": null,
+    "weights": {
+     "nd": 0.0,
+     "digit_sep": 0.0,
+     "hex_lit": 0.025,
+     "weird_ident": 0.22599115827713534,
+     "comment": 0.08829053139071043,
+     "returning": 0.3954514459136055,
+     "upsert": 0.3075260740517357,
+     "window": 0.20490687324711596,
+     "agg": 0.36546739371365394,
+     "agg_orderby": 0.16774407590942647,
+     "filter": 0.17547819929648956,
+     "cte": 0.17066858820225236,
+     "compound": 0.1143450094489084,
+     "join": 0.4489607889209828,
+     "subquery": 0.06,
+     "json": 0.155443342138144,
+     "rowvalue": 0.07669464585810917,
+     "distinct_from": 0.09999825190748313,
+     "datetime_fn": 0.04,
+     "strict": 0.15635195789175774,
+     "without_rowid": 0.11870060240368713,
+     "generated": 0.14857604800819763,
+     "check": 0.11401900381934985,
+     "default": 0.40382354184856084,
+     "fk": 0.08343892833592934,
+     "index": 0.5438462978452303,
+     "view": 0.2509321660504529,
+     "trigger": 0.35482917203366554,
+     "alter": 0.12914357507361515,
+     "fts5": 0.02,
+     "ctas": 0.03,
+     "pragma": 0.038776555871419455,
+     "explain": 0.0576045400592226,
+     "vacuum": 0.01,
+     "params": 0.0,
+     "multi_stmt": 0.0,
+     "tx": 0.0,
+     "queue": 0.0,
+     "request_ep": 0.0,
+     "follower": 0.0,
+     "strong": 0.0,
+     "linearizable": 0.0,
+     "noparse": 0.0,
+     "assoc": 0.0,
+     "blob_array": 0.0,
+     "temp_tx": 0.0,
+     "raw": 0.0,
+     "fault": 0.0,
+     "backup": 0.0
+    }
+   },
+   "count": 3
+  },
+  {
+   "t": 44.22,
+   "oracle": "returning_lost",
+   "signature": "parse_err:_:_: expected table name or left paren, found _|digit_sep,returning,limit_comma",
+   "sql": "INSERT -- c\n OR ABORT INTO t12 SELECT * FROM (WITH \"cte16\"(x0, x1) AS NOT MATERIALIZED (SELECT unhex(CASE WHEN [c15] THEN (t12.`c'13` <= T12.`c14`) ELSE `t12`.\"c'13\" END), -1 FROM \"t12\"), cte17(x0, x1) AS NOT MATERIALIZED (SELECT ALL 380.353 AS [c18], CASE WHEN char(-0.0, ('1_000' >= '')) THEN NOT (6) WHEN 1e7 THEN 12 ELSE CAST((NULL IN (989.266)) AS VARCHAR(3)) END) SELECT max(t6.[c7]) FILTER (WHERE likelihood(t6.c7, 0.5)), count(*) FILTER (WHERE [t6].C10), group_concat((a19.c5 GLOB t6.c9), '') FROM cte16 FULL OUTER JOIN t6 ON (CTE16.x0 IN ([cte16].x0, t6.[c11], `t6`.c9)) INNER JOIN `t1` AS a19 ON cte16.x1 WHERE (format('%.2f', CASE WHEN -1 THEN t6.[c8] WHEN T6.c9 THEN \"cte16\".X1 ELSE A19.c3 END) AND (cte16.x1 / 'a')) HAVING avg(CAST(`cte16`.X0 AS VARCHAR(3))) FILTER (WHERE a19.C3) > 1 INTERSECT SELECT ALL group_concat((NULL IS NOT DISTINCT FROM x'e9d3'), ','), total(NULL) AS \"c20\", total(('' - '_')) HAVING count(*) > 'rqlite' LIMIT 2 OFFSET 0) WHERE true ON CONFLICT([c14]) DO UPDATE SET C15 = excluded.[c15], \"c'13\" = [t12].\"c'13\", c14 = excluded.[c14] RETURNING CAST((t12.\"c15\" BETWEEN 1.5 AND \"c15\") AS NUMERIC) AS [r21], 1",
+   "params": null,
+   "flags": {},
+   "rqlite": {
+    "last_insert_id": 9
+   },
+   "expected_rows": [],
+   "episode": {
+    "schema_seed": 251835122697766,
+    "body_seed": 113388079731138,
+    "mode": "masked",
+    "force_fault": null,
+    "weights": {
+     "nd": 0.0,
+     "digit_sep": 0.0,
+     "hex_lit": 0.025,
+     "weird_ident": 0.2175207363895142,
+     "comment": 0.08708832700298405,
+     "returning": 0.3825397620804948,
+     "upsert": 0.3056877321757917,
+     "window": 0.19748627195666182,
+     "agg": 0.35009135941446823,
+     "agg_orderby": 0.18355832379048032,
+     "filter": 0.17609477425139397,
+     "cte": 0.17493521306257034,
+     "compound": 0.11504032755274567,
+     "join": 0.43314781637746935,
+     "subquery": 0.06752656151809354,
+     "json": 0.1496268945278601,
+     "rowvalue": 0.07799723879815301,
+     "distinct_from": 0.09473952849210192,
+     "datetime_fn": 0.04,
+     "strict": 0.15393129590499355,
+     "without_rowid": 0.12205857262386849,
+     "generated": 0.15148586117295035,
+     "check": 0.11354162450911942,
+     "default": 0.39370448770699185,
+     "fk": 0.08636595208153632,
+     "index": 0.5473057204027055,
+     "view": 0.26585107601343383,
+     "trigger": 0.36840268159368794,
+     "alter": 0.13261828620664384,
+     "fts5": 0.02,
+     "ctas": 0.03,
+     "pragma": 0.04207689107406854,
+     "explain": 0.05344163355480855,
+     "vacuum": 0.01,
+     "params": 0.0,
+     "multi_stmt": 0.0,
+     "tx": 0.0,
+     "queue": 0.0,
+     "request_ep": 0.0,
+     "follower": 0.0,
+     "strong": 0.0,
+     "linearizable": 0.0,
+     "noparse": 0.0,
+     "assoc": 0.0,
+     "blob_array": 0.0,
+     "temp_tx": 0.0,
+     "raw": 0.0,
+     "fault": 0.0,
+     "backup": 0.0
+    }
+   },
+   "count": 1
+  },
+  {
+   "t": 134.16,
+   "oracle": "state_mismatch",
+   "signature": "rows,rows|",
+   "diff": {
+    "t1": {
+     "only_first": [],
+     "only_second": [
+      [
+       "2147483648",
+       67,
+       "ukgvOA==",
+       "1"
+      ],
+      [
+       "0",
+       4096,
+       null,
+       "17"
+      ],
+      [
+       " 3.0 12",
+       10000000000000000,
+       76352.25,
+       "371.337"
+      ],
+      [
+       "\\",
+       -49079,
+       null,
+       "17"
+      ],
+      [
+       "134180",
+       1,
+       3e+19,
+       null
+      ]
+     ]
+    },
+    "t6": {
+     "only_first": [],
+     "only_second": [
+      [
+       1,
+       3.12e+32
+      ],
+      [
+       419163,
+       3.43139313633e+42
+      ],
+      [
+       550.66,
+       Infinity
+      ]
+     ]
+    }
+   },
+   "episode": {
+    "schema_seed": 53048624827547,
+    "body_seed": 256339655434191,
+    "mode": "masked",
+    "force_fault": null,
+    "weights": {
+     "nd": 0.0,
+     "digit_sep": 0.0,
+     "hex_lit": 0.025,
+     "weird_ident": 0.2051537859394092,
+     "comment": 0.0783616429518309,
+     "returning": 0.3513931834357384,
+     "upsert": 0.3067820844329663,
+     "window": 0.18731254975223993,
+     "agg": 0.3117386507415163,
+     "agg_orderby": 0.21074645529732067,
+     "filter": 0.18383001026431847,
+     "cte": 0.1626698649568144,
+     "compound": 0.11638998487305453,
+     "join": 0.39006052649862444,
+     "subquery": 0.08061536783467982,
+     "json": 0.142600619005371,
+     "rowvalue": 0.08089429211795679,
+     "distinct_from": 0.0839675822923083,
+     "datetime_fn": 0.046865258632467384,
+     "strict": 0.16380332114654686,
+     "without_rowid": 0.1350015321544343,
+     "generated": 0.14416215859805645,
+     "check": 0.10455573196734597,
+     "default": 0.35842389398392893,
+     "fk": 0.09102990717908041,
+     "index": 0.5606039942056321,
+     "view": 0.27531354286467535,
+     "trigger": 0.3757536939935324,
+     "alter": 0.1316887475316131,
+     "fts5": 0.02,
+     "ctas": 0.03,
+     "pragma": 0.051747733644954344,
+     "explain": 0.05969395582426365,
+     "vacuum": 0.01,
+     "params": 0.0,
+     "multi_stmt": 0.0,
+     "tx": 0.0,
+     "queue": 0.0,
+     "request_ep": 0.0,
+     "follower": 0.0,
+     "strong": 0.0,
+     "linearizable": 0.0,
+     "noparse": 0.0,
+     "assoc": 0.0,
+     "blob_array": 0.0,
+     "temp_tx": 0.0,
+     "raw": 0.0,
+     "fault": 0.0,
+     "backup": 0.0
+    }
+   },
+   "count": 1
+  }
+ ],
+ "seed": 2,
+ "guidance": true,
+ "plain": true,
+ "final_weights": {
+  "nd": 0.0,
+  "digit_sep": 0.0,
+  "hex_lit": 0.025,
+  "weird_ident": 0.075,
+  "comment": 0.12,
+  "returning": 0.125,
+  "upsert": 0.125,
+  "window": 0.075,
+  "agg": 0.125,
+  "agg_orderby": 0.47537560582508026,
+  "filter": 0.075,
+  "cte": 0.3,
+  "compound": 0.06,
+  "join": 0.175,
+  "subquery": 0.18846742913581419,
+  "json": 0.06,
+  "rowvalue": 0.03,
+  "distinct_from": 0.03,
+  "datetime_fn": 0.11071033916147092,
+  "strict": 0.3,
+  "without_rowid": 0.2,
+  "generated": 0.24,
+  "check": 0.2,
+  "default": 0.5,
+  "fk": 0.2057490564687587,
+  "index": 0.25,
+  "view": 0.15,
+  "trigger": 0.15,
+  "alter": 0.24,
+  "fts5": 0.02,
+  "ctas": 0.03,
+  "pragma": 0.1,
+  "explain": 0.025,
+  "vacuum": 0.01,
+  "params": 0.0,
+  "multi_stmt": 0.0,
+  "tx": 0.0,
+  "queue": 0.0,
+  "request_ep": 0.0,
+  "follower": 0.0,
+  "strong": 0.0,
+  "linearizable": 0.0,
+  "noparse": 0.0,
+  "assoc": 0.0,
+  "blob_array": 0.0,
+  "temp_tx": 0.0,
+  "raw": 0.0,
+  "fault": 0.0,
+  "backup": 0.0
+ },
+ "weight_history": [
+  {
+   "t": 1.4,
+   "nd": 0.0,
+   "digit_sep": 0.0,
+   "hex_lit": 0.05,
+   "weird_ident": 0.15,
+   "comment": 0.06,
+   "returning": 0.25,
+   "upsert": 0.25,
+   "window": 0.15,
+   "agg": 0.25,
+   "agg_orderby": 0.25,
+   "filter": 0.15,
+   "cte": 0.15,
+   "compound": 0.12,
+   "join": 0.35,
+   "subquery": 0.12,
+   "json": 0.12,
+   "rowvalue": 0.06,
+   "distinct_from": 0.06,
+   "datetime_fn": 0.08,
+   "strict": 0.15,
+   "without_rowid": 0.1,
+   "generated": 0.12,
+   "check": 0.1,
+   "default": 0.25,
+   "fk": 0.12,
+   "index": 0.5,
+   "view": 0.3,
+   "trigger": 0.3,
+   "alter": 0.12,
+   "fts5": 0.04,
+   "ctas": 0.06,
+   "pragma": 0.05,
+   "explain": 0.05,
+   "vacuum": 0.02,
+   "params": 0.0,
+   "multi_stmt": 0.0,
+   "tx": 0.0,
+   "queue": 0.0,
+   "request_ep": 0.0,
+   "follower": 0.0,
+   "strong": 0.0,
+   "linearizable": 0.0,
+   "noparse": 0.0,
+   "assoc": 0.0,
+   "blob_array": 0.0,
+   "temp_tx": 0.0,
+   "raw": 0.0,
+   "fault": 0.0,
+   "backup": 0.0
+  },
+  {
+   "t": 31.6,
+   "nd": 0.0,
+   "digit_sep": 0.0,
+   "hex_lit": 0.025,
+   "weird_ident": 0.226,
+   "comment": 0.088,
+   "returning": 0.395,
+   "upsert": 0.308,
+   "window": 0.205,
+   "agg": 0.365,
+   "agg_orderby": 0.168,
+   "filter": 0.175,
+   "cte": 0.171,
+   "compound": 0.114,
+   "join": 0.449,
+   "subquery": 0.06,
+   "json": 0.155,
+   "rowvalue": 0.077,
+   "distinct_from": 0.1,
+   "datetime_fn": 0.04,
+   "strict": 0.156,
+   "without_rowid": 0.119,
+   "generated": 0.149,
+   "check": 0.114,
+   "default": 0.404,
+   "fk": 0.083,
+   "index": 0.544,
+   "view": 0.251,
+   "trigger": 0.355,
+   "alter": 0.129,
+   "fts5": 0.02,
+   "ctas": 0.03,
+   "pragma": 0.039,
+   "explain": 0.058,
+   "vacuum": 0.01,
+   "params": 0.0,
+   "multi_stmt": 0.0,
+   "tx": 0.0,
+   "queue": 0.0,
+   "request_ep": 0.0,
+   "follower": 0.0,
+   "strong": 0.0,
+   "linearizable": 0.0,
+   "noparse": 0.0,
+   "assoc": 0.0,
+   "blob_array": 0.0,
+   "temp_tx": 0.0,
+   "raw": 0.0,
+   "fault": 0.0,
+   "backup": 0.0
+  },
+  {
+   "t": 61.7,
+   "nd": 0.0,
+   "digit_sep": 0.0,
+   "hex_lit": 0.025,
+   "weird_ident": 0.212,
+   "comment": 0.082,
+   "returning": 0.382,
+   "upsert": 0.299,
+   "window": 0.185,
+   "agg": 0.338,
+   "agg_orderby": 0.197,
+   "filter": 0.177,
+   "cte": 0.169,
+   "compound": 0.113,
+   "join": 0.416,
+   "subquery": 0.075,
+   "json": 0.15,
+   "rowvalue": 0.08,
+   "distinct_from": 0.089,
+   "datetime_fn": 0.04,
+   "strict": 0.169,
+   "without_rowid": 0.126,
+   "generated": 0.147,
+   "check": 0.115,
+   "default": 0.377,
+   "fk": 0.087,
+   "index": 0.565,
+   "view": 0.271,
+   "trigger": 0.378,
+   "alter": 0.123,
+   "fts5": 0.02,
+   "ctas": 0.03,
+   "pragma": 0.048,
+   "explain": 0.056,
+   "vacuum": 0.01,
+   "params": 0.0,
+   "multi_stmt": 0.0,
+   "tx": 0.0,
+   "queue": 0.0,
+   "request_ep": 0.0,
+   "follower": 0.0,
+   "strong": 0.0,
+   "linearizable": 0.0,
+   "noparse": 0.0,
+   "assoc": 0.0,
+   "blob_array": 0.0,
+   "temp_tx": 0.0,
+   "raw": 0.0,
+   "fault": 0.0,
+   "backup": 0.0
+  },
+  {
+   "t": 91.7,
+   "nd": 0.0,
+   "digit_sep": 0.0,
+   "hex_lit": 0.025,
+   "weird_ident": 0.208,
+   "comment": 0.078,
+   "returning": 0.362,
+   "upsert": 0.307,
+   "window": 0.19,
+   "agg": 0.318,
+   "agg_orderby": 0.198,
+   "filter": 0.182,
+   "cte": 0.166,
+   "compound": 0.114,
+   "join": 0.394,
+   "subquery": 0.079,
+   "json": 0.146,
+   "rowvalue": 0.08,
+   "distinct_from": 0.087,
+   "datetime_fn": 0.041,
+   "strict": 0.172,
+   "without_rowid": 0.129,
+   "generated": 0.148,
+   "check": 0.115,
+   "default": 0.358,
+   "fk": 0.088,
+   "index": 0.549,
+   "view": 0.277,
+   "trigger": 0.375,
+   "alter": 0.13,
+   "fts5": 0.02,
+   "ctas": 0.03,
+   "pragma": 0.051,
+   "explain": 0.059,
+   "vacuum": 0.01,
+   "params": 0.0,
+   "multi_stmt": 0.0,
+   "tx": 0.0,
+   "queue": 0.0,
+   "request_ep": 0.0,
+   "follower": 0.0,
+   "strong": 0.0,
+   "linearizable": 0.0,
+   "noparse": 0.0,
+   "assoc": 0.0,
+   "blob_array": 0.0,
+   "temp_tx": 0.0,
+   "raw": 0.0,
+   "fault": 0.0,
+   "backup": 0.0
+  },
+  {
+   "t": 121.7,
+   "nd": 0.0,
+   "digit_sep": 0.0,
+   "hex_lit": 0.025,
+   "weird_ident": 0.208,
+   "comment": 0.079,
+   "returning": 0.352,
+   "upsert": 0.304,
+   "window": 0.186,
+   "agg": 0.316,
+   "agg_orderby": 0.206,
+   "filter": 0.187,
+   "cte": 0.164,
+   "compound": 0.116,
+   "join": 0.395,
+   "subquery": 0.082,
+   "json": 0.143,
+   "rowvalue": 0.082,
+   "distinct_from": 0.085,
+   "datetime_fn": 0.044,
+   "strict": 0.167,
+   "without_rowid": 0.132,
+   "generated": 0.142,
+   "check": 0.106,
+   "default": 0.353,
+   "fk": 0.088,
+   "index": 0.557,
+   "view": 0.284,
+   "trigger": 0.367,
+   "alter": 0.135,
+   "fts5": 0.02,
+   "ctas": 0.03,
+   "pragma": 0.05,
+   "explain": 0.06,
+   "vacuum": 0.01,
+   "params": 0.0,
+   "multi_stmt": 0.0,
+   "tx": 0.0,
+   "queue": 0.0,
+   "request_ep": 0.0,
+   "follower": 0.0,
+   "strong": 0.0,
+   "linearizable": 0.0,
+   "noparse": 0.0,
+   "assoc": 0.0,
+   "blob_array": 0.0,
+   "temp_tx": 0.0,
+   "raw": 0.0,
+   "fault": 0.0,
+   "backup": 0.0
+  },
+  {
+   "t": 5628.0,
+   "nd": 0.0,
+   "digit_sep": 0.0,
+   "hex_lit": 0.025,
+   "weird_ident": 0.075,
+   "comment": 0.12,
+   "returning": 0.125,
+   "upsert": 0.125,
+   "window": 0.075,
+   "agg": 0.125,
+   "agg_orderby": 0.475,
+   "filter": 0.075,
+   "cte": 0.3,
+   "compound": 0.06,
+   "join": 0.175,
+   "subquery": 0.188,
+   "json": 0.06,
+   "rowvalue": 0.03,
+   "distinct_from": 0.03,
+   "datetime_fn": 0.111,
+   "strict": 0.3,
+   "without_rowid": 0.2,
+   "generated": 0.24,
+   "check": 0.2,
+   "default": 0.5,
+   "fk": 0.206,
+   "index": 0.25,
+   "view": 0.15,
+   "trigger": 0.15,
+   "alter": 0.24,
+   "fts5": 0.02,
+   "ctas": 0.03,
+   "pragma": 0.1,
+   "explain": 0.025,
+   "vacuum": 0.01,
+   "params": 0.0,
+   "multi_stmt": 0.0,
+   "tx": 0.0,
+   "queue": 0.0,
+   "request_ep": 0.0,
+   "follower": 0.0,
+   "strong": 0.0,
+   "linearizable": 0.0,
+   "noparse": 0.0,
+   "assoc": 0.0,
+   "blob_array": 0.0,
+   "temp_tx": 0.0,
+   "raw": 0.0,
+   "fault": 0.0,
+   "backup": 0.0
+  }
+ ],
+ "feature_yield": [
+  [
+   "pragma",
+   12.684
+  ],
+  [
+   "without_rowid",
+   9.951
+  ],
+  [
+   "default",
+   8.267
+  ],
+  [
+   "strict",
+   7.984
+  ],
+  [
+   "generated",
+   7.958
+  ],
+  [
+   "comment",
+   7.703
+  ],
+  [
+   "alter",
+   7.702
+  ],
+  [
+   "subquery",
+   7.082
+  ],
+  [
+   "check",
+   6.813
+  ],
+  [
+   "cte",
+   6.668
+  ],
+  [
+   "agg_orderby",
+   6.091
+  ],
+  [
+   "fk",
+   5.918
+  ],
+  [
+   "mut:body",
+   2.522
+  ],
+  [
+   "mut:mode",
+   1.708
+  ],
+  [
+   "mode:raw",
+   1.654
+  ],
+  [
+   "mut:fault",
+   1.447
+  ],
+  [
+   "mode:masked",
+   0.117
+  ],
+  [
+   "distinct_from",
+   0.099
+  ],
+  [
+   "weird_ident",
+   0.088
+  ],
+  [
+   "returning",
+   0.086
+  ],
+  [
+   "agg",
+   0.082
+  ],
+  [
+   "join",
+   0.072
+  ],
+  [
+   "json",
+   0.067
+  ],
+  [
+   "window",
+   0.054
+  ],
+  [
+   "filter",
+   0.05
+  ],
+  [
+   "index",
+   0.05
+  ],
+  [
+   "upsert",
+   0.046
+  ],
+  [
+   "trigger",
+   0.043
+  ],
+  [
+   "rowvalue",
+   0.04
+  ],
+  [
+   "compound",
+   0.035
+  ],
+  [
+   "explain",
+   0.03
+  ],
+  [
+   "view",
+   0.024
+  ]
+ ],
+ "corpus_size": 300
+}
