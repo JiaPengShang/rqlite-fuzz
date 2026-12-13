@@ -1,6 +1,6 @@
 # rqfuzz：面向 rqlite 的感知型差分模糊测试
 
-《分布式数据库》课程期末大作业（测试方向）的代码仓库。被测系统是
+rqfuzz 是一个针对 rqlite 的差分模糊测试工具。被测系统是
 [rqlite](https://github.com/rqlite/rqlite) v10.9.0（commit `af38b395`，内嵌 SQLite 3.54.1），
 一个用 Raft 复制 SQL 语句、每个节点运行 SQLite 的分布式关系数据库。
 
