@@ -56,7 +56,7 @@ for i, t in enumerate(ors):
     box(40 + i * 15.6, 3.5, 13.8, 10, t, fc="white", ec="#c53030", fs=7.5)
 arrow(56, 25.7, 56, 18.3)
 arrow(110, 39.7, 110, 18.3)
-box(2, 2, 26, 16, "发现记录\n→ 重放 / 最小化\n→ 自动归类 (B1–B9)\n→ 提交 issue", fc="#f7f7f7", ec="#555")
+box(2, 2, 26, 16, "发现记录\n→ 重放 / 最小化\n→ 自动归类 (B1–B11)\n→ 提交 issue", fc="#f7f7f7", ec="#555")
 arrow(37.7, 10, 28.3, 10)
 fig.savefig("figures/fig1_architecture.png", bbox_inches="tight")
 print("ok")

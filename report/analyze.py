@@ -125,7 +125,7 @@ def tables(runs):
     lines.append(f"完成的轮次：" + "，".join(f"{k}={n.get(k, 0)}" for k, *_ in CONFIGS) + "\n")
     base = st.mean(s["coverage_pct"] for _, s in runs.get("sqlancer", [])) if runs.get("sqlancer") else None
     base_final = [s["coverage_pct"] for _, s in runs.get("sqlancer", [])]
-    lines.append("### 表 5-1 30 分钟语句覆盖率（均值 ± 标准差）\n")
+    lines.append("### 表 5-2 30 分钟语句覆盖率（均值 ± 标准差）\n")
     lines.append("| 配置 | 覆盖率 % | 覆盖语句数 | 相对基线 | 执行语句数 | 达到基线最终覆盖率用时 |")
     lines.append("|---|---|---|---|---|---|")
     for key, label, *_ in CONFIGS:
@@ -147,7 +147,7 @@ def tables(runs):
 
     rt = {k: sum(s["counters"].get("ref_timeout", 0) for _, s in v) for k, v in runs.items()}
     lines.append("参考 SQLite 超时（被跳过比较）的情节数，3 轮合计：" + "，".join(f"{k}={v}" for k, v in rt.items()) + "\n")
-    lines.append("### 表 5-2 分模块覆盖率（%，各轮均值）\n")
+    lines.append("### 表 5-3 分模块覆盖率（%，各轮均值）\n")
     lines.append("| 模块 | 语句总数 | " + " | ".join(l for k, l, *_ in CONFIGS if runs.get(k)) + " |")
     lines.append("|---|---|" + "---|" * sum(1 for k, *_ in CONFIGS if runs.get(k)))
     pkg_rows = []
@@ -164,7 +164,7 @@ def tables(runs):
         lines.append(f"| {glabel} | {total} | " + " | ".join(f"{vals[k]:.1f}" for k, *_ in CONFIGS if k in vals) + " |")
     lines.append("")
 
-    lines.append("### 表 5-3 各配置发现的问题（首次发现时间，各轮中位数；括号内为发现该问题的轮数）\n")
+    lines.append("### 表 5-4 各配置发现的问题（首次发现时间，各轮中位数；括号内为发现该问题的轮数）\n")
     keys = [k for k, *_ in CONFIGS if runs.get(k)]
     lines.append("| 问题 | " + " | ".join(l for k, l, *_ in CONFIGS if runs.get(k)) + " |")
     lines.append("|---|" + "---|" * len(keys))

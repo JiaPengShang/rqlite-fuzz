@@ -4,12 +4,14 @@
 usage: python report/build_docx.py
 """
 
+import json
 import os
 import re
 import shutil
 import subprocess
 import zipfile
 from pathlib import Path
+from xml.sax.saxutils import escape
 
 HERE = Path(__file__).resolve().parent
 REF_DEFAULT = HERE / "ref-default.docx"
@@ -80,6 +82,21 @@ def make_reference() -> None:
                       for e in ("top", "left", "bottom", "right", "insideH", "insideV"))
     st = st.replace('<w:tblInd w:w="0" w:type="dxa" />\n      <w:tblCellMar>',
                     f'<w:tblInd w:w="0" w:type="dxa" /><w:tblBorders>{borders}</w:tblBorders>\n      <w:tblCellMar>', 1)
+    st = set_style(st, "Figure", ppr='<w:keepNext /><w:spacing w:before="120" w:after="0" /><w:jc w:val="center" />')
+    # numbered/bulleted lists use the same size and line spacing as the body text
+    extra = ('<w:style w:customStyle="1" w:styleId="ListBody" w:type="paragraph"><w:name w:val="List Body" /><w:basedOn w:val="BodyText" />'
+             '<w:pPr><w:spacing w:before="0" w:after="40" w:line="360" w:lineRule="auto" /><w:ind w:firstLineChars="0" w:firstLine="0" /><w:jc w:val="left" /></w:pPr></w:style>')
+    extra += ('<w:style w:customStyle="1" w:styleId="Reference" w:type="paragraph"><w:name w:val="Reference" /><w:basedOn w:val="Normal" />'
+              '<w:pPr><w:spacing w:before="0" w:after="60" w:line="320" w:lineRule="auto" /><w:ind w:left="480" w:hanging="480" /></w:pPr>'
+              '<w:rPr><w:sz w:val="21" /><w:szCs w:val="21" /></w:rPr></w:style>')
+    for n, left in ((1, 0), (2, 240)):
+        extra += (f'<w:style w:styleId="TOC{n}" w:type="paragraph"><w:name w:val="toc {n}" /><w:basedOn w:val="Normal" /><w:next w:val="Normal" /><w:uiPriority w:val="39" />'
+                  f'<w:pPr><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8296" /></w:tabs><w:spacing w:before="{20 if n == 1 else 0}" w:after="0" w:line="240" w:lineRule="auto" /><w:ind w:left="{left}" /></w:pPr><w:rPr><w:sz w:val="21" /><w:szCs w:val="21" /></w:rPr></w:style>')
+    extra += ('<w:style w:styleId="Footer" w:type="paragraph"><w:name w:val="footer" /><w:basedOn w:val="Normal" />'
+              '<w:pPr><w:jc w:val="center" /></w:pPr><w:rPr><w:sz w:val="18" /><w:szCs w:val="18" /></w:rPr></w:style>')
+    if 'w:styleId="Footer"' in st:
+        extra = extra[:extra.index('<w:style w:styleId="Footer"')]
+    st = st.replace("</w:styles>", extra + "</w:styles>")
     (tmp / "word/styles.xml").write_text(st, encoding="utf-8")
     # A4 page, margins 2.54 cm (top/bottom) and 3.17 cm (left/right)
     doc = (tmp / "word/document.xml").read_text(encoding="utf-8")
@@ -96,6 +113,65 @@ def make_reference() -> None:
     shutil.rmtree(tmp)
 
 
+TOC_PAGES = HERE / "toc_pages.json"  # heading -> page, from the preview PDF; Word refreshes it on open
+W = 'xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"'
+
+
+def polish(tmp: Path) -> None:
+    """Page numbers, table look, list size, references and a pre-filled table of contents."""
+    dp = tmp / "word/document.xml"
+    d = dp.read_text(encoding="utf-8")
+    # centred page number in the footer, none on the cover page
+    (tmp / "word/footer1.xml").write_text(
+        f'<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:ftr {W}><w:p><w:pPr><w:pStyle w:val="Footer" /><w:jc w:val="center" /></w:pPr>'
+        '<w:r><w:fldChar w:fldCharType="begin" /></w:r><w:r><w:instrText xml:space="preserve"> PAGE </w:instrText></w:r>'
+        '<w:r><w:fldChar w:fldCharType="separate" /></w:r><w:r><w:t>1</w:t></w:r><w:r><w:fldChar w:fldCharType="end" /></w:r></w:p></w:ftr>', encoding="utf-8")
+    ct = tmp / "[Content_Types].xml"
+    ct.write_text(ct.read_text(encoding="utf-8").replace("</Types>", '<Override PartName="/word/footer1.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml" /></Types>'), encoding="utf-8")
+    rel = tmp / "word/_rels/document.xml.rels"
+    rel.write_text(rel.read_text(encoding="utf-8").replace("</Relationships>", '<Relationship Id="rIdFooter1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/footer" Target="footer1.xml" /></Relationships>'), encoding="utf-8")
+    a, b = d.rsplit("<w:sectPr>", 1)
+    if "xmlns:r=" not in d[:3000]:
+        raise SystemExit("document.xml has no r: namespace")
+    b = b.replace("</w:sectPr>", "<w:titlePg /></w:sectPr>", 1)
+    d = a + '<w:sectPr><w:footerReference w:type="default" r:id="rIdFooter1" />' + b
+    # lists outside tables: same size as the body text
+    parts = re.split(r"(<w:tbl>.*?</w:tbl>)", d, flags=re.S)
+    for i in range(0, len(parts), 2):
+        parts[i] = re.sub(r'<w:pStyle w:val="(?:Compact|BodyText)" />(<w:numPr>)', r'<w:pStyle w:val="ListBody" />\1', parts[i])
+        if i:  # some space between a table and the text below it
+            parts[i] = re.sub(r'^(\s*<w:p><w:pPr><w:pStyle w:val="(?:FirstParagraph|BodyText)" />)(</w:pPr>)', r'\1<w:spacing w:before="160" />\2', parts[i])
+    for i in range(1, len(parts), 2):  # tables: rows stay on one page, header row bold on light grey
+        x = re.sub(r"<w:tr>(?!<w:trPr>)", "<w:tr><w:trPr><w:cantSplit /></w:trPr>", parts[i])
+        x = x.replace('<w:trPr><w:tblHeader', '<w:trPr><w:cantSplit /><w:tblHeader')
+        def head(m):
+            r = m.group(0).replace("<w:tcPr />", '<w:tcPr><w:shd w:val="clear" w:color="auto" w:fill="EDEDED" /></w:tcPr>')
+            r = re.sub(r"<w:r><w:rPr>(?!.*?<w:b />)", "<w:r><w:rPr>", r)
+            r = re.sub(r'<w:r><w:rPr>(<w:rFonts [^>]*/>)?', lambda k: f'<w:r><w:rPr>{k.group(1) or ""}<w:b /><w:bCs />', r)
+            return r.replace('<w:r><w:t ', '<w:r><w:rPr><w:b /><w:bCs /></w:rPr><w:t ')
+        parts[i] = re.sub(r'<w:tr><w:trPr><w:cantSplit /><w:tblHeader.*?</w:tr>', head, x, flags=re.S)
+    d = "".join(parts)
+    # references: hanging indent
+    if "参考文献</w:t>" in d:
+        i = d.rindex("参考文献</w:t>")
+        j = d.index('<w:pStyle w:val="Heading1" />', i)
+        d = d[:i] + re.sub(r'<w:pStyle w:val="(?:FirstParagraph|BodyText)" />', '<w:pStyle w:val="Reference" />', d[i:j]) + d[j:]
+    # table of contents
+    if TOC_PAGES.exists():
+        rows = json.loads(TOC_PAGES.read_text(encoding="utf-8"))
+        i = d.index(' TOC \\o')
+        a = d.rindex("<w:p>", 0, i)
+        b = d.index("</w:p>", i) + len("</w:p>")
+        out = []
+        for k, (lvl, text, page) in enumerate(rows):
+            pre = ('<w:r><w:fldChar w:fldCharType="begin" w:dirty="true" /></w:r><w:r><w:instrText xml:space="preserve"> TOC \\o "1-2" \\h \\z \\u </w:instrText></w:r>'
+                   '<w:r><w:fldChar w:fldCharType="separate" /></w:r>') if k == 0 else ""
+            post = '<w:r><w:fldChar w:fldCharType="end" /></w:r>' if k == len(rows) - 1 else ""
+            out.append(f'<w:p><w:pPr><w:pStyle w:val="TOC{lvl}" /></w:pPr>{pre}<w:r><w:t xml:space="preserve">{escape(text)}</w:t></w:r><w:r><w:tab /></w:r><w:r><w:t>{page}</w:t></w:r>{post}</w:p>')
+        d = d[:a] + "".join(out) + d[b:]
+    dp.write_text(d, encoding="utf-8")
+
+
 def main() -> None:
     make_reference()
     subprocess.run(["pandoc", "report.md", "-o", str(OUT), "--reference-doc", str(REF),
@@ -107,8 +183,11 @@ def main() -> None:
     sp = tmp / "word/settings.xml"
     st = sp.read_text(encoding="utf-8")
     if "updateFields" not in st:
-        st = st.replace("</w:settings>", '<w:updateFields w:val="true" /></w:settings>')
+        # the schema wants updateFields before any of these elements
+        st = re.sub(r"<w:(?:hdrShapeDefaults|footnotePr|endnotePr|compat|docVars|rsids|themeFontLang|clrSchemeMapping)\b|<m:mathPr\b|</w:settings>",
+                    lambda m: '<w:updateFields w:val="true" />' + m.group(0), st, count=1)
         sp.write_text(st, encoding="utf-8")
+    polish(tmp)
     OUT.unlink()
     with zipfile.ZipFile(OUT, "w", zipfile.ZIP_DEFLATED) as z:
         for f in sorted(tmp.rglob("*")):
