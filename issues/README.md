@@ -1,57 +1,43 @@
-# 发现的问题与提交计划（rqlite v10.9.0, commit af38b395）
+# Findings and upstream status
 
-每个问题都有：最小复现（`experiments/bugs/b*.py`，Python + 3 节点集群）和 curl 版复现（`issues/repro/*.sh`，用未插桩的 `bin/rqlited` 验证过）。
-重复检查：GitHub issue/PR 搜索 + rqlite 文档（rqlite.io 仓库）全文检索，日期 2026-12-09。
+The findings came from fuzzing rqlite v10.9.0 (commit `af38b395`). They were retested on v10.9.1 and v10.10.0 before filing.
 
-## 建议提交（新问题，未发现重复）
+Each finding has two reproductions:
+- a minimal Python script in `experiments/bugs/b*.py`, which runs against a 3-node cluster;
+- a curl version in `issues/repro/*.sh`, verified against the uninstrumented `bin/rqlited`.
 
-| 编号 | 问题 | 严重性 | 发现者 | 草稿 |
-|---|---|---|---|---|
-| B9 | 表中已用到最大 rowid 后，SQLite 随机选下一个 rowid，各副本选的不一样 → 副本静默不一致 | 高（数据不一致） | SQLancer 基线（R*Tree 场景），经 delta-debugging 最小化 | `B9_max_rowid_divergence.md` |
-| B8 | 含 FTS5/FTS4/R*Tree 表的 SQL 备份无法用 /db/load 恢复（影子表被重复 CREATE） | 中高（备份不可恢复） | rqfuzz（备份往返 oracle） | `B8_virtual_table_sql_backup.md` |
-| B1 | `PRAGMA locking_mode=EXCLUSIVE` 被放行，下一次写入使所有节点 fatal 退出 | 高（整个集群不可用） | SQLancer 基线 | `B1_locking_mode_exclusive.md` |
-| B6 | 结果含 ±Inf 时整个 HTTP 响应 500，但写入已提交；之后读这列的查询都 500 | 中 | rqfuzz 与 SQLancer 基线都发现了 | `B6_infinite_real_http500.md` |
-| B5 | `?noparse` 下带 RETURNING 的语句返回上一条语句的 rows_affected | 中低 | rqfuzz | `B5_noparse_returning_rows_affected.md` |
-| B10 | GROUP BY 中的 random() 被改写成字面量，SQLite 把“字面量 IS NOT NULL”折叠成 1 → 变成按第 1 列分组：静默写入与 SQLite 不同的数据，或合法语句报错 | 中低 | rqfuzz（masked 差分） | `B10_groupby_random_rewrite.md` |
-| B11 | DATETIME 列写入年份 > 9999 的整数时间戳后，返回该列的任何查询整体失败（Time.MarshalText） | 中 | rqfuzz（masked 差分） | `B11_datetime_year_out_of_range.md` |
+Before filing, each finding was checked for duplicates on 2026-12-09:
+- a search of rqlite's GitHub issues and pull requests;
+- a full-text search of the rqlite documentation (the rqlite.io repository).
 
-**已提交**：B8 → [rqlite #3131](https://github.com/rqlite/rqlite/issues/3131)（2026-12-10，v10.9.1 上复测通过）。
+## Reported upstream
 
-**2026-12-11**：维护者 otoolep 已确认 B8，并创建修复 PR #3132（未合并）。B9 在 PR #3134 的设计文档中被列为已知缺口，不再提交；B10 会随 PR #3134 在写语句上消失，暂不提交。
+| ID | Bug | Severity | Found by | Report | Fix |
+|---|---|---|---|---|---|
+| B8 | An SQL-format backup of a database with an FTS5, FTS4 or R*Tree table cannot be restored with `/db/load`: the shadow tables are created twice | Medium-high: backup cannot be restored | rqfuzz (backup round-trip oracle) | [rqlite#3131](https://github.com/rqlite/rqlite/issues/3131) | [#3132](https://github.com/rqlite/rqlite/pull/3132), released in v10.10.0 |
+| B6 | An infinite REAL value in a result makes the whole HTTP response a 500 even though the write was committed. After that, every query that reads the column also returns a 500 | Medium | rqfuzz and the SQLancer baseline | [rqlite#3135](https://github.com/rqlite/rqlite/issues/3135) | [#3136](https://github.com/rqlite/rqlite/pull/3136), released in v10.10.0 |
+| B11 | Writing an integer timestamp with a year above 9999 into a DATETIME column makes every later query that returns the column fail (`Time.MarshalText`). Millisecond timestamps trigger it too | Medium | rqfuzz (masked differential) | [rqlite#3142](https://github.com/rqlite/rqlite/issues/3142) | [#3143](https://github.com/rqlite/rqlite/pull/3143), released in v10.10.1 |
 
-**2026-12-11**：B6 已提交 → [rqlite #3135](https://github.com/rqlite/rqlite/issues/3135)（v10.9.1 上复测通过）。
+The rqlite changelog credits the B8 and B11 reports. Drafts: `B8_virtual_table_sql_backup.md`, `B6_infinite_real_http500.md`, `B11_datetime_year_out_of_range.md`.
 
-**2026-12-11（晚）**：B8（PR #3132，otoolep）和 B6（PR #3136，Twiink 编写、otoolep 合并）都已修复并关闭，随 v10.10.0 发布；更新日志在 B8 一条感谢了 @JiaPengShang。之后提交前改为在 v10.10.0 上复测。
+## Drafted, not filed
 
-**2026-12-11（v10.10.0 复测）**：已修复 B5（从 v10.9.1 起）、B6、B8；写语句已修复 B2、B3、B7、B10（B2、B7、B10 在强一致读上仍能复现）；仍能复现 B4、B9、B11；B1 未复测。B5 不再提交。B11 草稿已按 v10.10.0 重写，补充了毫秒时间戳的场景。
+| ID | Bug | Severity | Found by | Draft | Why not filed |
+|---|---|---|---|---|---|
+| B9 | Once a table has used the largest possible rowid, SQLite picks the next rowid at random. Each replica picks a different one, so the replicas silently diverge | High: data inconsistency | SQLancer baseline (R*Tree workload), minimised with delta debugging | `B9_max_rowid_divergence.md` | Listed as a known gap in the design notes of [#3134](https://github.com/rqlite/rqlite/pull/3134). Related to [#3092](https://github.com/rqlite/rqlite/issues/3092), which proposes a VFS that pins SQLite's random numbers |
+| B1 | `PRAGMA locking_mode=EXCLUSIVE` is accepted, and the next write makes every node exit with a fatal error | High: the whole cluster goes down | SQLancer baseline | `B1_locking_mode_exclusive.md` | Not yet filed. Triggering it needs write access, so it is written up as a robustness bug in line with rqlite's SECURITY.md. Not retested on v10.10.0 |
+| B5 | With `?noparse`, a statement with RETURNING reports the `rows_affected` of the previous statement | Medium-low | rqfuzz | `B5_noparse_returning_rows_affected.md` | Fixed in v10.9.1, which changed how `rows_affected` is computed ([#3127](https://github.com/rqlite/rqlite/issues/3127)) |
+| B10 | `random()` in a GROUP BY is rewritten to a literal. SQLite folds "literal IS NOT NULL" to 1, so the query groups by column 1 instead. The result is data that differs from SQLite, or an error on a valid statement | Medium-low | rqfuzz (masked differential) | `B10_groupby_random_rewrite.md` | Fixed for writes by [#3134](https://github.com/rqlite/rqlite/pull/3134) (v10.10.0); still reproduces on strong reads |
 
-**2026-12-11**：B11 已提交 → [rqlite #3142](https://github.com/rqlite/rqlite/issues/3142)（v10.10.0 上复测通过）。当天由 otoolep 的 [PR #3143](https://github.com/rqlite/rqlite/pull/3143) 修复并关闭（已合并到主分支，列入 v10.10.1 更新日志，尚未发布）。
+## Not filed: known, duplicate or fixed upstream
 
-剩余的建议顺序：B1（一次提一两个，间隔一段时间，避免刷屏）。
-
-B1 的说明：按 rqlite 的 SECURITY.md，崩溃类报告欢迎直接提 issue；需要有写权限才能触发，按"健壮性 bug"描述，不写成攻击。也可以改走 GitHub Security 私下报告，由你决定。
-
-## 不提交（已知 / 重复 / 正在修复）
-
-| 编号 | 问题 | 不提交的原因 |
+| ID | Finding | Reason |
 |---|---|---|
-| B2 | 数字分隔符 `1_000` 被拆成 `1 AS _000`，含 random() 的写/strong 读结果错误 | rqlite/sql PR #118（2026-12-07 开，未合并）"Scan digit separators" 已在修。我们独立发现，可在报告中作为"被上游修复印证"的证据 |
-| B7 | `LIMIT a, b` 被改写成 `LIMIT a OFFSET b`（偏移/条数对调） | 同上，PR #118 "Preserve comma-form LIMIT" |
-| B3 | 解析失败 → random() 不改写 → 副本不一致（聚合 ORDER BY、temp. 限定名、数字分隔符） | 具体语法 PR #118 都修了（我们收集的 2284 条解析失败语句在 PR 版解析器下全部通过）。"解析失败时静默放行"的机制问题可作为后续建议，暂不提 |
-| B4 | 解析失败时 RETURNING 结果被静默丢弃 | 重复：#2394（已关），通用修复 PR #2395 仍开着 |
-| S1 | 别的连接改了 schema 后，`PRAGMA index_list` 第一次返回空 | SQLite 自身行为（纯 SQLite 两个连接也一样），不是 rqlite 的 bug |
-| — | DATETIME 列的值被转成 RFC3339 / `0001-01-01T00:00:00Z` | 已知：#1658（open） |
-| — | 非 BLOB 列中的 BLOB 返回有损文本；BOOLEAN 列 -3 → false | 驱动按声明类型转换，属于设计（#1701 / #3047 vtypes）；不提 |
-| — | ORDER BY random()、DEFAULT/触发器中的 random、randomblob(?)、noparse 关闭改写 | 文档已声明的限制 |
-
-## 提交方式
-
-用 `gh issue create -R rqlite/rqlite --title ... --body-file ...`（账号 JiaPengShang）。每条都要你先确认。
-
-## 提交前检查（2026-12-10）
-
-- **版本**：v10.9.1 已发布（只修 #3127）。提交前先在 v10.9.1 上复测，并更新草稿里的版本号。
-- **B5**：v10.9.1 改了 `rows_affected` 的计算（#3127），必须复测后再决定是否提交。
-- **B9**：与 #3092（维护者的设想：用 VFS 固定 SQLite 的随机数）相关，草稿中已引用。
-- 维护者看重报告者本人的回复：提交后要自己看懂并回答评论。
-- **issue 模板的要求**：给出完整复现步骤；指出源码问题时附具体行的链接（用 commit 固定链接）。B8 已满足，其余草稿提交前要补。
+| B2 | The digit separator in `1_000` is parsed as `1 AS _000`. Writes and strong reads that contain `random()` then return wrong results | Fixed by "Scan digit separators" in [rqlite/sql#118](https://github.com/rqlite/sql/pull/118) (open). Fixed for writes in v10.10.0; still reproduces on strong reads |
+| B7 | `LIMIT a, b` is rewritten as `LIMIT a OFFSET b`, which swaps the offset and the row count | Fixed by "Preserve comma-form LIMIT" in rqlite/sql#118. Fixed for writes in v10.10.0; still reproduces on strong reads |
+| B3 | A statement that fails to parse skips the `random()` rewrite, so the replicas diverge. Triggers include aggregate ORDER BY, `temp.`-qualified names and digit separators | rqlite/sql#118 covers the syntax: all 2,284 collected statements that failed to parse are accepted by its parser. Fixed for writes in v10.10.0. The underlying behaviour, letting statements through unchanged when they fail to parse, could be raised separately |
+| B4 | RETURNING results are silently dropped when parsing fails | Duplicate of [#2394](https://github.com/rqlite/rqlite/issues/2394) (closed); the general fix [#2395](https://github.com/rqlite/rqlite/pull/2395) is still open |
+| S1 | After another connection changes the schema, the first `PRAGMA index_list` returns nothing | SQLite's own behaviour: two plain SQLite connections do the same |
+| — | DATETIME values are returned as RFC 3339 or `0001-01-01T00:00:00Z` | Known: [#1658](https://github.com/rqlite/rqlite/issues/1658) |
+| — | A BLOB in a non-BLOB column comes back as lossy text; -3 in a BOOLEAN column comes back as false | By design: the driver converts values by declared type (#1701, #3047) |
+| — | `ORDER BY random()`, `random()` in DEFAULT clauses and triggers, `randomblob(?)`, and `noparse` turning off the rewrite | Documented limitations |

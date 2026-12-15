@@ -1,4 +1,4 @@
-# third-party sources and build outputs (see README: 环境)
+# third-party sources and build outputs (see README: Setup)
 third_party/
 bin/
 .venv/
@@ -16,7 +16,7 @@ runs/exp2/*/*
 !runs/exp2/*/summary.json
 runs/**/*.log
 
-# the report contains the group members' personal information
+# the written report is kept out of the repository
 report/report.md
 report/report*.docx
 report/report*.pdf

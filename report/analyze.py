@@ -1,11 +1,13 @@
-"""Aggregate the comparison experiment (runs/exp/<config>-r<k>) into the tables
-and figures used in chapter 5 of the report.
+"""Aggregate the comparison experiment (runs/exp2/<config>-r<k>) into result tables
+and figures.
 
-usage: python report/analyze.py [runs/exp]
-writes report/results.md, report/figures/fig2_coverage_time.png,
-       report/figures/fig3_coverage_pkg.png
+usage: python report/analyze.py [runs/exp2] [--lang en|zh]
+  en (default): report/results.md, report/figures/en/fig2_coverage_time.png,
+                report/figures/en/fig3_coverage_pkg.png
+  zh:           report/results.zh-CN.md and the same figures in report/figures/
 """
 
+import argparse
 import json
 import statistics as st
 import sys
@@ -21,34 +23,93 @@ ROOT = HERE.parent
 sys.path.insert(0, str(ROOT))
 from rqfuzz.triage import classify_run  # noqa: E402
 
-EXP = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "runs/exp2"
-FIG = HERE / "figures"
+_ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+_ap.add_argument("exp", nargs="?", default=str(ROOT / "runs/exp2"), help="experiment directory")
+_ap.add_argument("--lang", choices=["en", "zh"], default="en", help="language of tables and figures")
+ARGS = _ap.parse_args()
+EXP = Path(ARGS.exp)
+LANG = ARGS.lang
+FIG = HERE / "figures" / "en" if LANG == "en" else HERE / "figures"
+RESULTS = HERE / ("results.md" if LANG == "en" else "results.zh-CN.md")
+
+# every user-visible string, in English and Chinese
+TEXT_EN = {
+    "configs": {"rqfuzz": "rqfuzz (full)", "noguide": "rqfuzz−guidance", "plain": "rqfuzz−aware",
+                "sqlancer": "SQLancer (baseline)"},
+    "groups": ["SQL parser (rqlite/sql)", "SQL rewriting (command/sql)", "Command encoding (command/*)",
+               "Database layer (db/*)", "Store and Raft (store/*)", "Snapshots (snapshot/*)", "HTTP API (http/*)",
+               "Cluster transport (cluster/tcp/proxy/queue)"],
+    "sep": ", ",
+    "rounds": "Completed rounds: ",
+    "cov_title": "### Statement coverage after 30 minutes (mean ± std)\n",
+    "cov_header": "| Configuration | Coverage % | Statements covered | vs. baseline | Statements executed "
+                  "| Time to reach the baseline's final coverage |",
+    "cov_note": "\nStatements executed: for SQLancer, the writes and reads it issued; for rqfuzz, the statements run "
+                "in episodes. Coverage is sampled about every 3 s; the time to reach the baseline's final coverage "
+                "is that of the slowest of the 3 rounds.\n",
+    "ref_timeout": "Episodes skipped because the reference SQLite timed out, summed over 3 rounds: ",
+    "pkg_title": "### Coverage by component (%, mean over rounds)\n",
+    "pkg_header": "| Component | Statements | ",
+    "bug_title": "### Bugs found by each configuration (median time to first detection; "
+                 "rounds that found it in parentheses)\n",
+    "bug_header": "| Bug | ",
+    "found": "{t} ({k}/{n})",
+    "total": "| Total (distinct) | ",
+    "time_axis": "Run time (log scale)",
+    "cov_axis": "Go statement coverage (%)",
+    "pkg_axis": "Statement coverage (%)",
+    "fonts": ["Helvetica Neue", "Arial", "DejaVu Sans"],
+}
+TEXT_ZH = {
+    "configs": {"rqfuzz": "rqfuzz（完整）", "noguide": "rqfuzz−guidance", "plain": "rqfuzz−aware",
+                "sqlancer": "SQLancer（基线）"},
+    "groups": ["SQL 解析器（rqlite/sql）", "SQL 改写（command/sql）", "命令编码（command/*）", "数据库层（db/*）",
+               "存储与 Raft（store/*）", "快照（snapshot/*）", "HTTP API（http/*）", "集群通信（cluster/tcp/proxy/queue）"],
+    "sep": "，",
+    "rounds": "完成的轮次：",
+    "cov_title": "### 30 分钟语句覆盖率（均值 ± 标准差）\n",
+    "cov_header": "| 配置 | 覆盖率 % | 覆盖语句数 | 相对基线 | 执行语句数 | 达到基线最终覆盖率用时 |",
+    "cov_note": "\n注：执行语句数对 SQLancer 为其发出的写+读语句数，对 rqfuzz 为情节中执行的语句数；"
+                "覆盖率约每 3 秒采样一次，“达到基线最终覆盖率用时”取 3 轮中最慢的一轮。\n",
+    "ref_timeout": "参考 SQLite 超时（被跳过比较）的情节数，3 轮合计：",
+    "pkg_title": "### 分模块覆盖率（%，各轮均值）\n",
+    "pkg_header": "| 模块 | 语句总数 | ",
+    "bug_title": "### 各配置发现的问题（首次发现时间，各轮中位数；括号内为发现该问题的轮数）\n",
+    "bug_header": "| 问题 | ",
+    "found": "{t}（{k}/{n}）",
+    "total": "| 合计（去重） | ",
+    "time_axis": "运行时间（对数刻度）",
+    "cov_axis": "Go 语句覆盖率 (%)",
+    "pkg_axis": "语句覆盖率 (%)",
+    "fonts": ["STHeiti", "Hiragino Sans GB", "Arial Unicode MS", "DejaVu Sans"],
+}
+T = TEXT_EN if LANG == "en" else TEXT_ZH
 FULL_RUN_S = 1700  # a round counts only if it ran (almost) the full 30 minutes
 
 # fixed categorical order (reference palette slots 1-4) + line style / marker so
 # the figures survive grayscale printing
-CONFIGS = [
-    ("rqfuzz", "rqfuzz（完整）", "#257de0", "-", "o"),
-    ("noguide", "rqfuzz−guidance", "#f47230", "--", "s"),
-    ("plain", "rqfuzz−aware", "#00b894", "-.", "^"),
-    ("sqlancer", "SQLancer（基线）", "#f2a600", ":", "D"),
-]
+CONFIGS = [(key, T["configs"][key], color, ls, marker) for key, color, ls, marker in [
+    ("rqfuzz", "#257de0", "-", "o"),
+    ("noguide", "#f47230", "--", "s"),
+    ("plain", "#00b894", "-.", "^"),
+    ("sqlancer", "#f2a600", ":", "D"),
+]]
 TEXT, TEXT2, GRID = "#191919", "#666666", "#e5e5e5"
 BUGS = ["B1", "B2", "B3", "B4", "B5", "B6", "B7", "B8", "B9", "B10", "B11"]
 
-GROUPS = [  # (label, package prefixes relative to github.com/rqlite/rqlite/v10/)
-    ("SQL 解析器（rqlite/sql）", ["@github.com/rqlite/sql"]),
-    ("SQL 改写（command/sql）", ["command/sql"]),
-    ("命令编码（command/*）", ["command", "command/encoding", "command/proto", "command/chunking"]),
-    ("数据库层（db/*）", ["db", "db/"]),
-    ("存储与 Raft（store/*）", ["store", "store/"]),
-    ("快照（snapshot/*）", ["snapshot", "snapshot/"]),
-    ("HTTP API（http/*）", ["http", "http/"]),
-    ("集群通信（cluster/tcp/proxy/queue）", ["cluster", "cluster/", "tcp", "tcp/", "proxy", "queue"]),
-]
+GROUPS = list(zip(T["groups"], [  # (label, package prefixes relative to github.com/rqlite/rqlite/v10/)
+    ["@github.com/rqlite/sql"],
+    ["command/sql"],
+    ["command", "command/encoding", "command/proto", "command/chunking"],
+    ["db", "db/"],
+    ["store", "store/"],
+    ["snapshot", "snapshot/"],
+    ["http", "http/"],
+    ["cluster", "cluster/", "tcp", "tcp/", "proxy", "queue"],
+]))
 
 plt.rcParams.update({
-    "font.sans-serif": ["STHeiti", "Hiragino Sans GB", "Arial Unicode MS", "DejaVu Sans"],
+    "font.sans-serif": T["fonts"],
     "axes.unicode_minus": False, "font.size": 9, "axes.edgecolor": TEXT2, "axes.labelcolor": TEXT,
     "xtick.color": TEXT2, "ytick.color": TEXT2, "text.color": TEXT,
 })
@@ -122,11 +183,11 @@ def fmt_t(t):
 def tables(runs):
     lines = []
     n = {k: len(v) for k, v in runs.items()}
-    lines.append(f"完成的轮次：" + "，".join(f"{k}={n.get(k, 0)}" for k, *_ in CONFIGS) + "\n")
+    lines.append(T["rounds"] + T["sep"].join(f"{k}={n.get(k, 0)}" for k, *_ in CONFIGS) + "\n")
     base = st.mean(s["coverage_pct"] for _, s in runs.get("sqlancer", [])) if runs.get("sqlancer") else None
     base_final = [s["coverage_pct"] for _, s in runs.get("sqlancer", [])]
-    lines.append("### 表 5-2 30 分钟语句覆盖率（均值 ± 标准差）\n")
-    lines.append("| 配置 | 覆盖率 % | 覆盖语句数 | 相对基线 | 执行语句数 | 达到基线最终覆盖率用时 |")
+    lines.append(T["cov_title"])
+    lines.append(T["cov_header"])
     lines.append("|---|---|---|---|---|---|")
     for key, label, *_ in CONFIGS:
         rs = [s for _, s in runs.get(key, [])]
@@ -142,13 +203,12 @@ def tables(runs):
             tt = f"≤ {max(ts):.0f} s" if ts and all(t is not None for t in ts) else "—"
         lines.append(f"| {label} | {ms(cov)} | {ms([s['covered_statements'] for s in rs], '{:.0f}')} | {rel} | "
                      f"{ms(stmts, '{:.0f}')} | {tt} |")
-    lines.append("\n注：执行语句数对 SQLancer 为其发出的写+读语句数，对 rqfuzz 为情节中执行的语句数；"
-                 "覆盖率约每 3 秒采样一次，“达到基线最终覆盖率用时”取 3 轮中最慢的一轮。\n")
+    lines.append(T["cov_note"])
 
     rt = {k: sum(s["counters"].get("ref_timeout", 0) for _, s in v) for k, v in runs.items()}
-    lines.append("参考 SQLite 超时（被跳过比较）的情节数，3 轮合计：" + "，".join(f"{k}={v}" for k, v in rt.items()) + "\n")
-    lines.append("### 表 5-3 分模块覆盖率（%，各轮均值）\n")
-    lines.append("| 模块 | 语句总数 | " + " | ".join(l for k, l, *_ in CONFIGS if runs.get(k)) + " |")
+    lines.append(T["ref_timeout"] + T["sep"].join(f"{k}={v}" for k, v in rt.items()) + "\n")
+    lines.append(T["pkg_title"])
+    lines.append(T["pkg_header"] + " | ".join(l for k, l, *_ in CONFIGS if runs.get(k)) + " |")
     lines.append("|---|---|" + "---|" * sum(1 for k, *_ in CONFIGS if runs.get(k)))
     pkg_rows = []
     any_run = next(s for v in runs.values() for _, s in v)
@@ -164,18 +224,18 @@ def tables(runs):
         lines.append(f"| {glabel} | {total} | " + " | ".join(f"{vals[k]:.1f}" for k, *_ in CONFIGS if k in vals) + " |")
     lines.append("")
 
-    lines.append("### 表 5-4 各配置发现的问题（首次发现时间，各轮中位数；括号内为发现该问题的轮数）\n")
+    lines.append(T["bug_title"])
     keys = [k for k, *_ in CONFIGS if runs.get(k)]
-    lines.append("| 问题 | " + " | ".join(l for k, l, *_ in CONFIGS if runs.get(k)) + " |")
+    lines.append(T["bug_header"] + " | ".join(l for k, l, *_ in CONFIGS if runs.get(k)) + " |")
     lines.append("|---|" + "---|" * len(keys))
     per = {k: [first_times(s) for _, s in runs[k]] for k in keys}
     for b in BUGS:
         cells = []
         for k in keys:
             ts = [ft[b] for ft in per[k] if b in ft]
-            cells.append(f"{fmt_t(st.median(ts))}（{len(ts)}/{len(per[k])}）" if ts else "—")
+            cells.append(T["found"].format(t=fmt_t(st.median(ts)), k=len(ts), n=len(per[k])) if ts else "—")
         lines.append(f"| {b} | " + " | ".join(cells) + " |")
-    lines.append("| 合计（去重） | " + " | ".join(str(len({b for ft in per[k] for b in ft})) for k in keys) + " |")
+    lines.append(T["total"] + " | ".join(str(len({b for ft in per[k] for b in ft})) for k in keys) + " |")
     lines.append("")
     return "\n".join(lines), pkg_rows
 
@@ -205,8 +265,8 @@ def fig_time(runs):
     ax.xaxis.set_minor_locator(FixedLocator([]))
     ax.xaxis.set_major_formatter(FuncFormatter(lambda v, _: {1: "1 s", 10: "10 s", 60: "1 min", 300: "5 min", 1800: "30 min"}.get(int(v), "")))
     ax.set_xlim(1, 1800)
-    ax.set_xlabel("运行时间（对数刻度）")
-    ax.set_ylabel("Go 语句覆盖率 (%)")
+    ax.set_xlabel(T["time_axis"])
+    ax.set_ylabel(T["cov_axis"])
     ax.grid(True, color=GRID, lw=0.6)
     ax.set_axisbelow(True)
     for sp in ("top", "right"):
@@ -230,7 +290,7 @@ def fig_pkg(pkg_rows):
         ax.barh([i + off for i in range(len(rows))], [r[2][key] for r in rows], height=h, color=color,
                 hatch=hatches.get(key, ""), edgecolor="white", linewidth=0, label=label.replace("−", "-"))
     ax.set_yticks(range(len(rows)), [f"{r[0]}\nn={r[1]}" for r in rows], fontsize=8)
-    ax.set_xlabel("语句覆盖率 (%)")
+    ax.set_xlabel(T["pkg_axis"])
     ax.set_xlim(0, 100)
     ax.set_ylim(-0.55, len(rows) - 0.45)
     ax.grid(True, axis="x", color=GRID, lw=0.6)
@@ -248,7 +308,8 @@ def fig_pkg(pkg_rows):
 def main():
     runs = load()
     md, pkg_rows = tables(runs)
-    (HERE / "results.md").write_text(md, encoding="utf-8")
+    FIG.mkdir(parents=True, exist_ok=True)
+    RESULTS.write_text(md, encoding="utf-8")
     fig_time(runs)
     fig_pkg(pkg_rows)
     print(md)

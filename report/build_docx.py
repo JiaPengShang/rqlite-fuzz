@@ -1,5 +1,6 @@
 """Build report.docx from report.md with pandoc and a Chinese-style reference doc
-(A4, 宋体/Times New Roman body 12pt, 黑体 headings, 1.5 line spacing, grid tables).
+(A4, SimSun/Times New Roman body 12pt, SimHei headings, 1.5 line spacing, grid tables).
+report.md is not part of the repository.
 
 usage: python report/build_docx.py
 """
@@ -19,7 +20,7 @@ REF = HERE / "reference.docx"
 OUT = HERE / "report.docx"
 
 # PREVIEW=1 swaps in fonts LibreOffice can see on macOS, only for checking the layout;
-# the real document uses 宋体/黑体 (SimSun/SimHei, shipped with Word and Windows).
+# the real document uses SimSun/SimHei, which Word and Windows ship under their Chinese names.
 PREVIEW = os.environ.get("PREVIEW") == "1"
 SONG, HEI = ("Songti SC", "Heiti SC") if PREVIEW else ("宋体", "黑体")
 if PREVIEW:
